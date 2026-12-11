@@ -73,6 +73,12 @@ func writeError(w http.ResponseWriter, r *http.Request, log *slog.Logger, err er
 		p.Title = "NullPointerException"
 	case errors.As(err, &failure):
 		p.Title = failure.Title
+		if failure.Title == "HttpMediaTypeNotSupportedException" {
+			// Spring rejects the media type while picking a handler, before @CrossOrigin applies.
+			for _, k := range []string{"Vary", "Access-Control-Allow-Origin", "Access-Control-Expose-Headers"} {
+				w.Header().Del(k)
+			}
+		}
 	}
 	if p.Status == http.StatusInternalServerError {
 		log.Error("unexpected error", "method", r.Method, "path", r.URL.Path, "title", p.Title, "error", err)

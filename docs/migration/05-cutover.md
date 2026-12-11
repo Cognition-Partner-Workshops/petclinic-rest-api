@@ -54,7 +54,7 @@ Notes on reading these numbers:
 - The load step is a warm-up so the memory reading isn't taken on an idle process. It is not a throughput benchmark. The
   client was a single-process Python script, so timings mostly reflect the client.
 - Java's 227 tests and Go's 46 tests are not comparable one to one. Most of Go's behaviour checking is in the
-  220-request contract suite (`parity/`), which tests both services.
+  225-request contract suite (`parity/`), which tests both services.
 
 ## Cutover plan (strangler fig)
 

@@ -1,5 +1,6 @@
 [
  {
+  "allow": null,
   "body": [
    {
     "address": "110 W. Liberty St.",
@@ -287,9 +288,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "address": "638 Cardinal Ave.",
@@ -350,9 +353,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "address": "638 Cardinal Ave.",
@@ -413,9 +418,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -433,9 +440,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "110 W. Liberty St.",
    "city": "Madison",
@@ -473,9 +482,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "2693 Commerce St.",
    "city": "McFarland",
@@ -524,9 +535,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -544,9 +557,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/abc",
@@ -572,9 +587,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "1995-09-04",
    "id": 7,
@@ -615,9 +632,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -635,9 +654,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -655,9 +676,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "birthDate": "2000-09-07",
@@ -845,9 +868,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "1995-09-04",
    "id": 7,
@@ -888,9 +913,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -908,9 +935,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "date": "2010-03-04",
@@ -953,9 +982,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2010-03-04",
    "description": "rabies shot",
@@ -978,9 +1009,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -998,9 +1031,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "firstName": "James",
@@ -1079,9 +1114,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Linda",
    "id": 3,
@@ -1113,9 +1150,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -1133,9 +1172,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "id": 1,
@@ -1166,9 +1207,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 1,
    "name": "radiology"
@@ -1189,9 +1232,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -1209,9 +1254,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "id": 1,
@@ -1254,9 +1301,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 1,
    "name": "cat"
@@ -1277,9 +1326,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -1297,9 +1348,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "address": "110 W. Liberty St.",
@@ -1587,9 +1640,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 1,
    "name": "cat"
@@ -1613,15 +1668,18 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
   "body": null,
   "contentType": null,
   "cors": {
    "access-control-allow-methods": "POST",
    "access-control-allow-origin": "*",
-   "access-control-expose-headers": "errors, content-type"
+   "access-control-expose-headers": "errors, content-type",
+   "access-control-max-age": "1800"
   },
   "id": "cors.preflight",
   "location": null,
@@ -1637,9 +1695,132 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
+  "body": null,
+  "contentType": null,
+  "cors": {
+   "access-control-allow-headers": "content-type",
+   "access-control-allow-methods": "POST",
+   "access-control-allow-origin": "*",
+   "access-control-expose-headers": "errors, content-type",
+   "access-control-max-age": "1800"
+  },
+  "id": "cors.preflight.headers",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+  "wwwAuthenticate": null
+ },
+ {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
+  "body": null,
+  "contentType": null,
+  "cors": {
+   "access-control-allow-methods": "GET",
+   "access-control-allow-origin": "*",
+   "access-control-expose-headers": "errors, content-type",
+   "access-control-max-age": "1800"
+  },
+  "id": "cors.preflight.badId",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/owners/abc",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+  "wwwAuthenticate": null
+ },
+ {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "cors.preflight.methodNotMapped",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "vary": null,
+  "wwwAuthenticate": null
+ },
+ {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "cors.preflight.unknownRoute",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/nope",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "vary": null,
+  "wwwAuthenticate": null
+ },
+ {
+  "allow": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, TRACE",
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "cors.preflight.actuator",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/actuator/health",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "vary": null,
+  "wwwAuthenticate": null
+ },
+ {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/1",
@@ -1665,9 +1846,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/oops",
@@ -1693,9 +1876,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/nope",
@@ -1721,9 +1906,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Springfield",
@@ -1749,9 +1936,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -1802,9 +1991,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -1855,9 +2046,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -1890,9 +2083,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -1918,9 +2113,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -1946,9 +2143,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -1974,9 +2173,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Springfield",
@@ -2002,9 +2203,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -2037,9 +2240,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -2065,9 +2270,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Springfield",
@@ -2093,9 +2300,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -2113,9 +2322,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -2133,9 +2344,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11",
@@ -2168,9 +2381,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/11",
@@ -2196,9 +2411,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Shelbyville",
@@ -2224,9 +2441,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 14,
@@ -2254,9 +2473,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -2274,9 +2495,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2309,9 +2532,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2344,9 +2569,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2379,9 +2606,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2407,9 +2636,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2435,9 +2666,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2470,9 +2703,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 16,
@@ -2500,9 +2735,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2535,9 +2772,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/11/pets",
@@ -2563,9 +2802,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 17,
@@ -2593,9 +2834,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -2613,9 +2856,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -2633,9 +2878,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -2653,9 +2900,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets/14",
@@ -2688,9 +2937,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/11/pets/14",
@@ -2716,9 +2967,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 14,
@@ -2746,9 +2999,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-01-01",
    "description": "checkup",
@@ -2771,9 +3026,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-06-01",
    "description": "vaccine",
@@ -2796,9 +3053,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/owners/11/pets/999/visits",
@@ -2824,9 +3083,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": null,
    "description": "no date",
@@ -2849,9 +3110,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/11/pets/14/visits",
@@ -2884,9 +3147,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-02-02",
    "description": "dental",
@@ -2909,9 +3174,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/visits",
@@ -2944,9 +3211,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/visits",
@@ -2972,9 +3241,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/visits",
@@ -3007,9 +3278,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -3027,9 +3300,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3047,9 +3322,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/visits/5",
@@ -3082,9 +3359,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-03-03",
    "description": "updated",
@@ -3107,9 +3386,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/14",
@@ -3135,9 +3416,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/14",
@@ -3163,9 +3446,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/14",
@@ -3191,9 +3476,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3211,9 +3498,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pets/14",
@@ -3246,9 +3535,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/14",
@@ -3274,9 +3565,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/14",
@@ -3302,9 +3595,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3322,9 +3617,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3342,9 +3639,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "date": "2010-03-04",
@@ -3411,9 +3710,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 7,
    "name": "ferret"
@@ -3434,9 +3735,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pettypes",
@@ -3469,9 +3772,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -3489,9 +3794,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pettypes/7",
@@ -3524,9 +3831,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3544,9 +3853,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pettypes/7",
@@ -3579,9 +3890,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "id": 1,
@@ -3628,9 +3941,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3648,9 +3963,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3668,9 +3985,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 4,
    "name": "oncology"
@@ -3691,9 +4010,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/specialties",
@@ -3726,9 +4047,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -3746,9 +4069,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3766,9 +4091,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/specialties/4",
@@ -3801,9 +4128,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 4,
    "name": "cardiology"
@@ -3824,9 +4153,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Ann",
    "id": 7,
@@ -3858,9 +4189,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Bob",
    "id": 8,
@@ -3883,9 +4216,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Cid",
    "id": 9,
@@ -3908,9 +4243,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/vets",
@@ -3955,9 +4292,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -3975,9 +4314,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -3995,9 +4336,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/vets/7",
@@ -4036,9 +4379,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Ann",
    "id": 7,
@@ -4066,9 +4411,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/specialties/1",
@@ -4094,9 +4441,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Helen",
    "id": 2,
@@ -4124,9 +4473,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4144,9 +4495,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4164,9 +4517,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4184,9 +4539,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "firstName": "James",
@@ -4277,9 +4634,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4297,9 +4656,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4317,9 +4678,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4337,9 +4700,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/owners/11",
@@ -4365,9 +4730,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/owners/6",
@@ -4393,9 +4760,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2010-03-04",
    "description": "rabies shot",
@@ -4418,9 +4787,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4438,9 +4809,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4458,9 +4831,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4478,9 +4853,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4498,9 +4875,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -4518,9 +4897,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/owners/1",
@@ -4546,9 +4927,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2002-06-08",
    "id": 13,
@@ -4576,9 +4959,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "address": "110 W. Liberty St.",
@@ -4883,9 +5268,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "secret",
@@ -4912,9 +5299,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "secret",
@@ -4944,9 +5333,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "other",
@@ -4973,9 +5364,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/users",
@@ -5001,9 +5394,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/users",
@@ -5036,9 +5431,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/users",
@@ -5064,9 +5461,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/users",
@@ -5099,9 +5498,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5119,9 +5520,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5139,9 +5542,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": [
    {
     "firstName": "James",
@@ -5232,9 +5637,11 @@
   },
   "status": 200,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "110 W. Liberty St.",
    "city": "Madison",
@@ -5272,9 +5679,11 @@
   },
   "status": 200,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "$2a$10$9.K7vzaGAEyTLUt3reHWme1tXiaspQaIcEi9F91/qRzYtUXVrqVUe",
@@ -5301,9 +5710,11 @@
   },
   "status": 201,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "110 W. Liberty St.",
    "city": "Madison",
@@ -5341,9 +5752,11 @@
   },
   "status": 200,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "id": 1,
@@ -5378,9 +5791,11 @@
   },
   "status": 200,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/vets",
@@ -5406,9 +5821,11 @@
   },
   "status": 500,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pettypes",
@@ -5434,9 +5851,11 @@
   },
   "status": 500,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/users",
@@ -5462,9 +5881,11 @@
   },
   "status": 500,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": false,
    "password": "$2a$10$9.K7vzaGAEyTLUt3reHWme1tXiaspQaIcEi9F91/qRzYtUXVrqVUe",
@@ -5491,9 +5912,11 @@
   },
   "status": 201,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5511,9 +5934,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "pw",
@@ -5540,9 +5965,11 @@
   },
   "status": 201,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5560,9 +5987,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5580,9 +6009,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5600,9 +6031,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5620,9 +6053,11 @@
   },
   "status": 401,
   "target": "secure",
+  "vary": null,
   "wwwAuthenticate": "Basic realm=\"Realm\""
  },
  {
+  "allow": null,
   "body": [
    {
     "firstName": "James",
@@ -5713,9 +6148,11 @@
   },
   "status": 200,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/vets",
@@ -5760,9 +6197,11 @@
   },
   "status": 400,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/vets/abc",
@@ -5788,9 +6227,11 @@
   },
   "status": 500,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/vets/-1",
@@ -5816,9 +6257,11 @@
   },
   "status": 500,
   "target": "secure",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "groups": [
     "liveness",
@@ -5842,9 +6285,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "groups": [
     "liveness",
@@ -5868,9 +6313,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "status": "UP"
   },
@@ -5890,9 +6337,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5910,9 +6359,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": "application/json",
   "cors": null,
@@ -5930,9 +6381,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": "GET, HEAD, OPTIONS, POST",
   "body": null,
   "contentType": null,
   "cors": null,
@@ -5950,9 +6403,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/-1",
@@ -5978,9 +6433,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/99999999999",
@@ -6006,9 +6463,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "2693 Commerce St.",
    "city": "McFarland",
@@ -6057,9 +6516,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -6085,9 +6546,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -6113,9 +6576,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -6141,9 +6606,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -6169,9 +6636,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -6204,9 +6673,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -6239,9 +6710,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners",
@@ -6274,9 +6747,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -6302,9 +6777,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": null,
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Springfield",
@@ -6330,9 +6807,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "address": "1 Main St",
    "city": "Springfield",
@@ -6358,9 +6837,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 18,
@@ -6388,9 +6869,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 19,
@@ -6418,9 +6901,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/3/pets",
@@ -6453,9 +6938,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "birthDate": "2020-01-01",
    "id": 20,
@@ -6483,9 +6970,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/3/pets",
@@ -6518,9 +7007,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/owners/3/pets",
@@ -6553,9 +7044,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/3/pets",
@@ -6581,9 +7074,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pets/3",
@@ -6622,9 +7117,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/pettypes/2",
@@ -6657,9 +7154,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/visits",
@@ -6692,9 +7191,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/visits",
@@ -6727,9 +7228,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-01-01",
    "description": "overwritten",
@@ -6752,9 +7255,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-01-01",
    "description": "overwritten",
@@ -6777,9 +7282,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/visits",
@@ -6805,9 +7312,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/visits",
@@ -6833,9 +7342,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "id": 2,
    "name": "surgery"
@@ -6856,9 +7367,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/specialties",
@@ -6884,9 +7397,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/specialties",
@@ -6919,9 +7434,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Linda",
    "id": 3,
@@ -6949,9 +7466,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "firstName": "Linda",
    "id": 3,
@@ -6979,9 +7498,11 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/vets",
@@ -7007,9 +7528,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/vets",
@@ -7042,9 +7565,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/vets",
@@ -7070,9 +7595,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/vets/3",
@@ -7105,9 +7632,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/users",
@@ -7133,9 +7662,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/users",
@@ -7161,9 +7692,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The request contains invalid or missing parameters",
    "instance": "/petclinic/api/users",
@@ -7196,9 +7729,11 @@
   },
   "status": 400,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "x",
@@ -7225,9 +7760,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "enabled": true,
    "password": "x",
@@ -7254,9 +7791,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/users",
@@ -7282,9 +7821,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "The requested resource could not be processed due to a data constraint violation",
    "instance": "/petclinic/api/users",
@@ -7310,9 +7851,11 @@
   },
   "status": 404,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": "2024-01-01",
    "description": "dated",
@@ -7335,9 +7878,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "date": null,
    "description": "undated",
@@ -7360,9 +7905,11 @@
   },
   "status": 201,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/3",
@@ -7388,9 +7935,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/3",
@@ -7416,9 +7965,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners/3/pets/3",
@@ -7444,9 +7995,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": null,
   "contentType": null,
   "cors": null,
@@ -7464,9 +8017,11 @@
   },
   "status": 204,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets/3",
@@ -7492,9 +8047,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/owners",
@@ -7520,9 +8077,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": {
    "detail": "An unexpected error occurred while processing your request",
    "instance": "/petclinic/api/pets",
@@ -7548,9 +8107,11 @@
   },
   "status": 500,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  },
  {
+  "allow": null,
   "body": [
    {
     "date": "2024-01-01",
@@ -7605,6 +8166,7 @@
   },
   "status": 200,
   "target": "open",
+  "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
   "wwwAuthenticate": null
  }
 ]

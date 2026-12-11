@@ -59,6 +59,11 @@ CASES = [
     ("owners.list.emptyLastName", "GET", "/api/owners?lastName=", None, None, "open"),
     ("cors.simple", "GET", "/api/pettypes/1", None, None, "open", ORIGIN),
     ("cors.preflight", "OPTIONS", "/api/owners", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "POST"})),
+    ("cors.preflight.headers", "OPTIONS", "/api/pettypes", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "POST", "Access-Control-Request-Headers": "content-type"})),
+    ("cors.preflight.badId", "OPTIONS", "/api/owners/abc", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "GET"})),
+    ("cors.preflight.methodNotMapped", "OPTIONS", "/api/owners", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "PATCH"})),
+    ("cors.preflight.unknownRoute", "OPTIONS", "/api/nope", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "GET"})),
+    ("cors.preflight.actuator", "OPTIONS", "/actuator/health", None, None, "open", dict(ORIGIN, **{"Access-Control-Request-Method": "GET"})),
     ("method.notAllowed", "PATCH", "/api/owners/1", {"city": "x"}, None, "open"),
     ("failing.oops", "GET", "/api/oops", None, None, "open"),
     ("unknown.route", "GET", "/api/nope", None, None, "open"),
@@ -264,7 +269,8 @@ CASES = [
 ]
 
 HEADERS_KEPT = ("content-type", "location", "www-authenticate", "access-control-allow-origin",
-                "access-control-expose-headers", "access-control-allow-methods",
+                "access-control-expose-headers", "access-control-allow-methods", "access-control-allow-headers",
+                "access-control-max-age", "vary", "allow",
                 "x-content-type-options", "x-xss-protection", "cache-control", "pragma", "expires", "x-frame-options")
 SECURITY_HEADERS = ("x-content-type-options", "x-xss-protection", "cache-control", "pragma", "expires", "x-frame-options")
 TS_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$")
@@ -297,7 +303,13 @@ def call(base, method, path, body, auth, extra=None):
         status, hdrs, raw = resp.status, resp.headers, resp.read()
     except urllib.error.HTTPError as e:
         status, hdrs, raw = e.code, e.headers, e.read()
-    return status, {k.lower(): v for k, v in hdrs.items() if k.lower() in HEADERS_KEPT}, raw
+    kept = {}
+    for k in {k.lower() for k in hdrs.keys()} & set(HEADERS_KEPT):
+        kept[k] = ", ".join(hdrs.get_all(k))
+    if "allow" in kept:
+        # Spring builds the plain-OPTIONS Allow list from a hash set, so its order changes between JVM runs.
+        kept["allow"] = ", ".join(sorted(m.strip() for m in kept["allow"].split(",")))
+    return status, kept, raw
 
 
 def normalise(obj, base, top=True):
@@ -342,6 +354,7 @@ def record(args):
                         "status": status, "contentType": ctype or None,
                         "location": hdrs.get("location"), "wwwAuthenticate": hdrs.get("www-authenticate"),
                         "cors": {k: v for k, v in hdrs.items() if k.startswith("access-control")} or None,
+                        "vary": hdrs.get("vary"), "allow": hdrs.get("allow"),
                         "securityHeaders": {k: hdrs[k] for k in SECURITY_HEADERS if k in hdrs} or None,
                         "body": parsed})
         print(f"{status}  {method:6} {path:42} {cid}")
@@ -369,7 +382,7 @@ def diff(args):
             mismatches += 1
             continue
         notes = []
-        for field in ("status", "contentType", "location", "wwwAuthenticate", "cors", "securityHeaders", "body"):
+        for field in ("status", "contentType", "location", "wwwAuthenticate", "cors", "vary", "allow", "securityHeaders", "body"):
             if ra.get(field) != rb.get(field):
                 notes.append(field)
         ok = not notes

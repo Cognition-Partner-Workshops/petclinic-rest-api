@@ -181,11 +181,25 @@ func TestCORS(t *testing.T) {
 		t.Fatalf("simple: %v", got.header)
 	}
 	pre := do(t, srv, "OPTIONS", "/api/owners", "", "Origin", "http://example.com", "Access-Control-Request-Method", "POST")
-	if pre.status != 200 || pre.header.Get("Access-Control-Allow-Methods") != "POST" {
+	if pre.status != 200 || pre.header.Get("Access-Control-Allow-Methods") != "POST" ||
+		strings.Join(pre.header.Values("Vary"), ", ") != "Origin, Access-Control-Request-Method, Access-Control-Request-Headers" ||
+		pre.header.Get("Allow") != "GET, HEAD, POST, PUT, DELETE, OPTIONS, TRACE, PATCH" {
 		t.Fatalf("preflight: %d %v", pre.status, pre.header)
+	}
+	// Spring answers preflights it has no CORS config for with 200 and Allow only.
+	for _, c := range [][2]string{{"/api/owners", "PATCH"}, {"/api/nope", "GET"}, {"/actuator/health", "GET"}} {
+		pre := do(t, srv, "OPTIONS", c[0], "", "Origin", "http://example.com", "Access-Control-Request-Method", c[1])
+		if pre.status != 200 || pre.header.Get("Access-Control-Allow-Origin") != "" || pre.header.Get("Vary") != "" ||
+			pre.header.Get("Allow") != "GET, HEAD, POST, PUT, DELETE, OPTIONS, TRACE, PATCH" {
+			t.Fatalf("preflight %v: %d %v", c, pre.status, pre.header)
+		}
 	}
 	if got := do(t, srv, "GET", "/api/nope", "", "Origin", "http://example.com"); got.header.Get("Access-Control-Allow-Origin") != "" {
 		t.Fatal("unknown routes must not get CORS headers")
+	}
+	if got := do(t, srv, "POST", "/api/owners", `{}`, "Origin", "http://example.com", "Content-Type", "text/plain"); got.status != 500 ||
+		got.header.Get("Access-Control-Allow-Origin") != "" || got.header.Get("Vary") != "" {
+		t.Fatalf("unsupported media type must not get CORS headers: %d %v", got.status, got.header)
 	}
 }
 

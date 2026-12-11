@@ -50,7 +50,7 @@ func NewRouter(opt Options) http.Handler {
 	if opt.SecurityEnabled {
 		root.Use(basicAuth(opt.Users, opt.Log))
 	}
-	root.Use(preflight(root))
+	root.Use(preflight(root, opt.ContextPath+"/api/"))
 	root.Use(middleware.GetHead)
 
 	root.NotFound(func(w http.ResponseWriter, r *http.Request) {
@@ -280,8 +280,12 @@ func cors(next http.Handler) http.Handler {
 	})
 }
 
-// preflight answers CORS preflight requests for any route that accepts the requested method.
-func preflight(root chi.Routes) func(http.Handler) http.Handler {
+// preflightAllow is the Allow header Spring's DispatcherServlet writes on every preflight answer.
+const preflightAllow = "GET, HEAD, POST, PUT, DELETE, OPTIONS, TRACE, PATCH"
+
+// preflight answers CORS preflight requests like Spring: always 200, with CORS headers only when an
+// @CrossOrigin route (everything under /api) accepts the requested method.
+func preflight(root chi.Routes, corsPrefix string) func(http.Handler) http.Handler {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 			method := r.Header.Get("Access-Control-Request-Method")
@@ -289,19 +293,21 @@ func preflight(root chi.Routes) func(http.Handler) http.Handler {
 				next.ServeHTTP(w, r)
 				return
 			}
-			if !root.Match(chi.NewRouteContext(), method, r.URL.Path) {
-				w.WriteHeader(http.StatusForbidden)
-				_, _ = w.Write([]byte("Invalid CORS request"))
-				return
-			}
 			hdr := w.Header()
-			hdr.Set("Access-Control-Allow-Origin", "*")
-			hdr.Set("Access-Control-Allow-Methods", method)
-			if reqHeaders := r.Header.Get("Access-Control-Request-Headers"); reqHeaders != "" {
-				hdr.Set("Access-Control-Allow-Headers", reqHeaders)
+			if strings.HasPrefix(r.URL.Path, corsPrefix) && root.Match(chi.NewRouteContext(), method, r.URL.Path) {
+				hdr.Add("Vary", "Origin")
+				hdr.Add("Vary", "Access-Control-Request-Method")
+				hdr.Add("Vary", "Access-Control-Request-Headers")
+				hdr.Set("Access-Control-Allow-Origin", "*")
+				hdr.Set("Access-Control-Allow-Methods", method)
+				if reqHeaders := r.Header.Get("Access-Control-Request-Headers"); reqHeaders != "" {
+					hdr.Set("Access-Control-Allow-Headers", reqHeaders)
+				}
+				hdr.Set("Access-Control-Expose-Headers", exposedHeaders)
+				hdr.Set("Access-Control-Max-Age", "1800")
 			}
-			hdr.Set("Access-Control-Expose-Headers", exposedHeaders)
-			hdr.Set("Access-Control-Max-Age", "1800")
+			hdr.Set("Allow", preflightAllow)
+			hdr.Set("Content-Length", "0")
 			w.WriteHeader(http.StatusOK)
 		})
 	}

@@ -4,7 +4,7 @@ This directory documents a phased migration of the Spring Boot PetClinic REST AP
 Go service lives in [`go/`](../../go), answers on the same `/petclinic/api/...` URLs and shares the same PostgreSQL schema,
 so traffic can move one endpoint group at a time.
 
-**Result:** on the same database, Go matches Java on **220/220** contract requests, and the repository's Postman suite
+**Result:** on the same database, Go matches Java on **225/225** contract requests, and the repository's Postman suite
 passes against both (7 requests, 12 assertions, 0 failures each).
 
 | Phase | Outcome | Document |
@@ -13,7 +13,7 @@ passes against both (7 requests, 12 assertions, 0 failures each).
 | 1. Architecture & mapping | Side-by-side strangler migration on a shared PostgreSQL schema. Stack: `net/http` + chi, pgx with hand-written SQL, an in-repo validator, env config, `slog`, Java's SQL scripts embedded. Includes a Spring → Go mapping table. | [01-architecture.md](01-architecture.md) |
 | 2. Scaffolding & data layer | Go module, config, connection pool, `db.InTx` transactions, embedded schema (byte-for-byte check against Java), models with Java's sort orders, repositories for all 7 areas, PostgreSQL-backed tests. | code: `go/internal/{config,db,model,repository}` |
 | 3. Service & API layer | All operations: handlers, DTO mapping, lenient Jackson-style JSON reading, Bean Validation messages, ProblemDetail errors with Java exception titles, Basic auth + roles, CORS, health. | code: `go/internal/{service,api,validate,apperr}`, `go/cmd/petclinic` |
-| 4. Parity verification | Newman on both services (identical). Contract suite extended to 220 requests: 220/220 identical. Two gaps found and fixed (actuator health body, Spring Security headers). Remaining scope differences explained. | [04-parity-report.md](04-parity-report.md) |
+| 4. Parity verification | Newman on both services (identical). Contract suite extended to 225 requests: 225/225 identical. Three gaps found and fixed (actuator health body, Spring Security headers, CORS preflight headers — the last found by a live browser side-by-side run). Remaining scope differences explained. | [04-parity-report.md](04-parity-report.md) |
 | 5. Cutover readiness | Go Dockerfile (distroless), side-by-side compose with a strangler router, Makefile, measured comparison: 575 MB → 22 MB image, 4.2 s → 0.29 s startup, 380 → 2.5 MiB idle memory. | [05-cutover.md](05-cutover.md) |
 
 ## Quick start
@@ -30,7 +30,7 @@ Each database test creates and drops its own database, and these tests are skipp
 
 ## Parity tooling
 
-`parity/contract_diff.py` (Python stdlib only) replays 220 ordered requests against a freshly seeded service and compares
+`parity/contract_diff.py` (Python stdlib only) replays 225 ordered requests against a freshly seeded service and compares
 two recordings. It compares status, content type, Location, WWW-Authenticate, CORS and security headers, and the
 normalised JSON body. Recordings and reports are in [`evidence/`](evidence).
 
