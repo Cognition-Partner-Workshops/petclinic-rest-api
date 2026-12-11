@@ -216,7 +216,9 @@ func (r *Repository) visits(ctx context.Context, where string, args ...any) ([]m
 	return collect(rows, err, scanVisit)
 }
 
-func (r *Repository) FindAllVisits(ctx context.Context) ([]model.Visit, error) { return r.visits(ctx, "") }
+func (r *Repository) FindAllVisits(ctx context.Context) ([]model.Visit, error) {
+	return r.visits(ctx, "")
+}
 
 func (r *Repository) FindVisit(ctx context.Context, id int) (*model.Visit, error) {
 	return first(r.visits(ctx, "WHERE id = $1", id))
