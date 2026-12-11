@@ -1,0 +1,7452 @@
+[
+ {
+  "body": [
+   {
+    "address": "110 W. Liberty St.",
+    "city": "Madison",
+    "firstName": "George",
+    "id": 1,
+    "lastName": "Franklin",
+    "pets": [
+     {
+      "birthDate": "2010-09-07",
+      "id": 1,
+      "name": "Leo",
+      "ownerId": 1,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551023"
+   },
+   {
+    "address": "638 Cardinal Ave.",
+    "city": "Sun Prairie",
+    "firstName": "Betty",
+    "id": 2,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2012-08-06",
+      "id": 2,
+      "name": "Basil",
+      "ownerId": 2,
+      "type": {
+       "id": 6,
+       "name": "hamster"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551749"
+   },
+   {
+    "address": "2693 Commerce St.",
+    "city": "McFarland",
+    "firstName": "Eduardo",
+    "id": 3,
+    "lastName": "Rodriquez",
+    "pets": [
+     {
+      "birthDate": "2010-03-07",
+      "id": 4,
+      "name": "Jewel",
+      "ownerId": 3,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     },
+     {
+      "birthDate": "2011-04-17",
+      "id": 3,
+      "name": "Rosy",
+      "ownerId": 3,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085558763"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2010-11-30",
+      "id": 5,
+      "name": "Iggy",
+      "ownerId": 4,
+      "type": {
+       "id": 3,
+       "name": "lizard"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085553198"
+   },
+   {
+    "address": "2387 S. Fair Way",
+    "city": "Madison",
+    "firstName": "Peter",
+    "id": 5,
+    "lastName": "McTavish",
+    "pets": [
+     {
+      "birthDate": "2010-01-20",
+      "id": 6,
+      "name": "George",
+      "ownerId": 5,
+      "type": {
+       "id": 4,
+       "name": "snake"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085552765"
+   },
+   {
+    "address": "105 N. Lake St.",
+    "city": "Monona",
+    "firstName": "Jean",
+    "id": 6,
+    "lastName": "Coleman",
+    "pets": [
+     {
+      "birthDate": "2012-09-04",
+      "id": 8,
+      "name": "Max",
+      "ownerId": 6,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": [
+       {
+        "date": "2013-01-03",
+        "description": "neutered",
+        "id": 3,
+        "petId": 8
+       },
+       {
+        "date": "2013-01-02",
+        "description": "rabies shot",
+        "id": 2,
+        "petId": 8
+       }
+      ]
+     },
+     {
+      "birthDate": "2012-09-04",
+      "id": 7,
+      "name": "Samantha",
+      "ownerId": 6,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": [
+       {
+        "date": "2013-01-04",
+        "description": "spayed",
+        "id": 4,
+        "petId": 7
+       },
+       {
+        "date": "2013-01-01",
+        "description": "rabies shot",
+        "id": 1,
+        "petId": 7
+       }
+      ]
+     }
+    ],
+    "telephone": "6085552654"
+   },
+   {
+    "address": "1450 Oak Blvd.",
+    "city": "Monona",
+    "firstName": "Jeff",
+    "id": 7,
+    "lastName": "Black",
+    "pets": [
+     {
+      "birthDate": "2011-08-06",
+      "id": 9,
+      "name": "Lucky",
+      "ownerId": 7,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555387"
+   },
+   {
+    "address": "345 Maple St.",
+    "city": "Madison",
+    "firstName": "Maria",
+    "id": 8,
+    "lastName": "Escobito",
+    "pets": [
+     {
+      "birthDate": "2007-02-24",
+      "id": 10,
+      "name": "Mulligan",
+      "ownerId": 8,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085557683"
+   },
+   {
+    "address": "2749 Blackhawk Trail",
+    "city": "Madison",
+    "firstName": "David",
+    "id": 9,
+    "lastName": "Schroeder",
+    "pets": [
+     {
+      "birthDate": "2010-03-09",
+      "id": 11,
+      "name": "Freddy",
+      "ownerId": 9,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085559435"
+   },
+   {
+    "address": "2335 Independence La.",
+    "city": "Waunakee",
+    "firstName": "Carlos",
+    "id": 10,
+    "lastName": "Estaban",
+    "pets": [
+     {
+      "birthDate": "2010-06-24",
+      "id": 12,
+      "name": "Lucky",
+      "ownerId": 10,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     },
+     {
+      "birthDate": "2012-06-08",
+      "id": 13,
+      "name": "Sly",
+      "ownerId": 10,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555487"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "address": "638 Cardinal Ave.",
+    "city": "Sun Prairie",
+    "firstName": "Betty",
+    "id": 2,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2012-08-06",
+      "id": 2,
+      "name": "Basil",
+      "ownerId": 2,
+      "type": {
+       "id": 6,
+       "name": "hamster"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551749"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2010-11-30",
+      "id": 5,
+      "name": "Iggy",
+      "ownerId": 4,
+      "type": {
+       "id": 3,
+       "name": "lizard"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085553198"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.list.byLastName",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners?lastName=Davis",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "address": "638 Cardinal Ave.",
+    "city": "Sun Prairie",
+    "firstName": "Betty",
+    "id": 2,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2012-08-06",
+      "id": 2,
+      "name": "Basil",
+      "ownerId": 2,
+      "type": {
+       "id": 6,
+       "name": "hamster"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551749"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2010-11-30",
+      "id": 5,
+      "name": "Iggy",
+      "ownerId": 4,
+      "type": {
+       "id": 3,
+       "name": "lizard"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085553198"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.list.byLastNamePrefix",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners?lastName=Da",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.list.byLastName.none",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners?lastName=zzz",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "110 W. Liberty St.",
+   "city": "Madison",
+   "firstName": "George",
+   "id": 1,
+   "lastName": "Franklin",
+   "pets": [
+    {
+     "birthDate": "2010-09-07",
+     "id": 1,
+     "name": "Leo",
+     "ownerId": 1,
+     "type": {
+      "id": 1,
+      "name": "cat"
+     },
+     "visits": []
+    }
+   ],
+   "telephone": "6085551023"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "2693 Commerce St.",
+   "city": "McFarland",
+   "firstName": "Eduardo",
+   "id": 3,
+   "lastName": "Rodriquez",
+   "pets": [
+    {
+     "birthDate": "2010-03-07",
+     "id": 4,
+     "name": "Jewel",
+     "ownerId": 3,
+     "type": {
+      "id": 2,
+      "name": "dog"
+     },
+     "visits": []
+    },
+    {
+     "birthDate": "2011-04-17",
+     "id": 3,
+     "name": "Rosy",
+     "ownerId": 3,
+     "type": {
+      "id": 2,
+      "name": "dog"
+     },
+     "visits": []
+    }
+   ],
+   "telephone": "6085558763"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.get.multiPets",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/abc",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentTypeMismatchException",
+   "type": "<base>/petclinic/api/owners/abc"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.get.badId",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/abc",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2012-09-04",
+   "id": 7,
+   "name": "Samantha",
+   "ownerId": 6,
+   "type": {
+    "id": 1,
+    "name": "cat"
+   },
+   "visits": [
+    {
+     "date": "2013-01-04",
+     "description": "spayed",
+     "id": 4,
+     "petId": 7
+    },
+    {
+     "date": "2013-01-01",
+     "description": "rabies shot",
+     "id": 1,
+     "petId": 7
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.pet.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/6/pets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.get.notOwned",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/1/pets/2",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.get.ownerMissing",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/999/pets/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "birthDate": "2010-09-07",
+    "id": 1,
+    "name": "Leo",
+    "ownerId": 1,
+    "type": {
+     "id": 1,
+     "name": "cat"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2012-08-06",
+    "id": 2,
+    "name": "Basil",
+    "ownerId": 2,
+    "type": {
+     "id": 6,
+     "name": "hamster"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2011-04-17",
+    "id": 3,
+    "name": "Rosy",
+    "ownerId": 3,
+    "type": {
+     "id": 2,
+     "name": "dog"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-03-07",
+    "id": 4,
+    "name": "Jewel",
+    "ownerId": 3,
+    "type": {
+     "id": 2,
+     "name": "dog"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-11-30",
+    "id": 5,
+    "name": "Iggy",
+    "ownerId": 4,
+    "type": {
+     "id": 3,
+     "name": "lizard"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-01-20",
+    "id": 6,
+    "name": "George",
+    "ownerId": 5,
+    "type": {
+     "id": 4,
+     "name": "snake"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2012-09-04",
+    "id": 7,
+    "name": "Samantha",
+    "ownerId": 6,
+    "type": {
+     "id": 1,
+     "name": "cat"
+    },
+    "visits": [
+     {
+      "date": "2013-01-04",
+      "description": "spayed",
+      "id": 4,
+      "petId": 7
+     },
+     {
+      "date": "2013-01-01",
+      "description": "rabies shot",
+      "id": 1,
+      "petId": 7
+     }
+    ]
+   },
+   {
+    "birthDate": "2012-09-04",
+    "id": 8,
+    "name": "Max",
+    "ownerId": 6,
+    "type": {
+     "id": 1,
+     "name": "cat"
+    },
+    "visits": [
+     {
+      "date": "2013-01-03",
+      "description": "neutered",
+      "id": 3,
+      "petId": 8
+     },
+     {
+      "date": "2013-01-02",
+      "description": "rabies shot",
+      "id": 2,
+      "petId": 8
+     }
+    ]
+   },
+   {
+    "birthDate": "2011-08-06",
+    "id": 9,
+    "name": "Lucky",
+    "ownerId": 7,
+    "type": {
+     "id": 5,
+     "name": "bird"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2007-02-24",
+    "id": 10,
+    "name": "Mulligan",
+    "ownerId": 8,
+    "type": {
+     "id": 2,
+     "name": "dog"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-03-09",
+    "id": 11,
+    "name": "Freddy",
+    "ownerId": 9,
+    "type": {
+     "id": 5,
+     "name": "bird"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-06-24",
+    "id": 12,
+    "name": "Lucky",
+    "ownerId": 10,
+    "type": {
+     "id": 2,
+     "name": "dog"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2012-06-08",
+    "id": 13,
+    "name": "Sly",
+    "ownerId": 10,
+    "type": {
+     "id": 1,
+     "name": "cat"
+    },
+    "visits": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2012-09-04",
+   "id": 7,
+   "name": "Samantha",
+   "ownerId": 6,
+   "type": {
+    "id": 1,
+    "name": "cat"
+   },
+   "visits": [
+    {
+     "date": "2013-01-04",
+     "description": "spayed",
+     "id": 4,
+     "petId": 7
+    },
+    {
+     "date": "2013-01-01",
+     "description": "rabies shot",
+     "id": 1,
+     "petId": 7
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "date": "2013-01-01",
+    "description": "rabies shot",
+    "id": 1,
+    "petId": 7
+   },
+   {
+    "date": "2013-01-02",
+    "description": "rabies shot",
+    "id": 2,
+    "petId": 8
+   },
+   {
+    "date": "2013-01-03",
+    "description": "neutered",
+    "id": 3,
+    "petId": 8
+   },
+   {
+    "date": "2013-01-04",
+    "description": "spayed",
+    "id": 4,
+    "petId": 7
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2013-01-01",
+   "description": "rabies shot",
+   "id": 1,
+   "petId": 7
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "visits.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "firstName": "James",
+    "id": 1,
+    "lastName": "Carter",
+    "specialties": []
+   },
+   {
+    "firstName": "Helen",
+    "id": 2,
+    "lastName": "Leary",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Linda",
+    "id": 3,
+    "lastName": "Douglas",
+    "specialties": [
+     {
+      "id": 3,
+      "name": "dentistry"
+     },
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Rafael",
+    "id": 4,
+    "lastName": "Ortega",
+    "specialties": [
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Henry",
+    "id": 5,
+    "lastName": "Stevens",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Sharon",
+    "id": 6,
+    "lastName": "Jenkins",
+    "specialties": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Linda",
+   "id": 3,
+   "lastName": "Douglas",
+   "specialties": [
+    {
+     "id": 3,
+     "name": "dentistry"
+    },
+    {
+     "id": 2,
+     "name": "surgery"
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "vets.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "id": 1,
+    "name": "radiology"
+   },
+   {
+    "id": 2,
+    "name": "surgery"
+   },
+   {
+    "id": 3,
+    "name": "dentistry"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 1,
+   "name": "radiology"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/specialties/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "specialties.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/specialties/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "id": 1,
+    "name": "cat"
+   },
+   {
+    "id": 2,
+    "name": "dog"
+   },
+   {
+    "id": 3,
+    "name": "lizard"
+   },
+   {
+    "id": 4,
+    "name": "snake"
+   },
+   {
+    "id": 5,
+    "name": "bird"
+   },
+   {
+    "id": 6,
+    "name": "hamster"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pettypes.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 1,
+   "name": "cat"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pettypes.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.get.404",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "address": "110 W. Liberty St.",
+    "city": "Madison",
+    "firstName": "George",
+    "id": 1,
+    "lastName": "Franklin",
+    "pets": [
+     {
+      "birthDate": "2010-09-07",
+      "id": 1,
+      "name": "Leo",
+      "ownerId": 1,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551023"
+   },
+   {
+    "address": "638 Cardinal Ave.",
+    "city": "Sun Prairie",
+    "firstName": "Betty",
+    "id": 2,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2012-08-06",
+      "id": 2,
+      "name": "Basil",
+      "ownerId": 2,
+      "type": {
+       "id": 6,
+       "name": "hamster"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085551749"
+   },
+   {
+    "address": "2693 Commerce St.",
+    "city": "McFarland",
+    "firstName": "Eduardo",
+    "id": 3,
+    "lastName": "Rodriquez",
+    "pets": [
+     {
+      "birthDate": "2010-03-07",
+      "id": 4,
+      "name": "Jewel",
+      "ownerId": 3,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     },
+     {
+      "birthDate": "2011-04-17",
+      "id": 3,
+      "name": "Rosy",
+      "ownerId": 3,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085558763"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [
+     {
+      "birthDate": "2010-11-30",
+      "id": 5,
+      "name": "Iggy",
+      "ownerId": 4,
+      "type": {
+       "id": 3,
+       "name": "lizard"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085553198"
+   },
+   {
+    "address": "2387 S. Fair Way",
+    "city": "Madison",
+    "firstName": "Peter",
+    "id": 5,
+    "lastName": "McTavish",
+    "pets": [
+     {
+      "birthDate": "2010-01-20",
+      "id": 6,
+      "name": "George",
+      "ownerId": 5,
+      "type": {
+       "id": 4,
+       "name": "snake"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085552765"
+   },
+   {
+    "address": "105 N. Lake St.",
+    "city": "Monona",
+    "firstName": "Jean",
+    "id": 6,
+    "lastName": "Coleman",
+    "pets": [
+     {
+      "birthDate": "2012-09-04",
+      "id": 8,
+      "name": "Max",
+      "ownerId": 6,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": [
+       {
+        "date": "2013-01-03",
+        "description": "neutered",
+        "id": 3,
+        "petId": 8
+       },
+       {
+        "date": "2013-01-02",
+        "description": "rabies shot",
+        "id": 2,
+        "petId": 8
+       }
+      ]
+     },
+     {
+      "birthDate": "2012-09-04",
+      "id": 7,
+      "name": "Samantha",
+      "ownerId": 6,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": [
+       {
+        "date": "2013-01-04",
+        "description": "spayed",
+        "id": 4,
+        "petId": 7
+       },
+       {
+        "date": "2013-01-01",
+        "description": "rabies shot",
+        "id": 1,
+        "petId": 7
+       }
+      ]
+     }
+    ],
+    "telephone": "6085552654"
+   },
+   {
+    "address": "1450 Oak Blvd.",
+    "city": "Monona",
+    "firstName": "Jeff",
+    "id": 7,
+    "lastName": "Black",
+    "pets": [
+     {
+      "birthDate": "2011-08-06",
+      "id": 9,
+      "name": "Lucky",
+      "ownerId": 7,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555387"
+   },
+   {
+    "address": "345 Maple St.",
+    "city": "Madison",
+    "firstName": "Maria",
+    "id": 8,
+    "lastName": "Escobito",
+    "pets": [
+     {
+      "birthDate": "2007-02-24",
+      "id": 10,
+      "name": "Mulligan",
+      "ownerId": 8,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085557683"
+   },
+   {
+    "address": "2749 Blackhawk Trail",
+    "city": "Madison",
+    "firstName": "David",
+    "id": 9,
+    "lastName": "Schroeder",
+    "pets": [
+     {
+      "birthDate": "2010-03-09",
+      "id": 11,
+      "name": "Freddy",
+      "ownerId": 9,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085559435"
+   },
+   {
+    "address": "2335 Independence La.",
+    "city": "Waunakee",
+    "firstName": "Carlos",
+    "id": 10,
+    "lastName": "Estaban",
+    "pets": [
+     {
+      "birthDate": "2010-06-24",
+      "id": 12,
+      "name": "Lucky",
+      "ownerId": 10,
+      "type": {
+       "id": 2,
+       "name": "dog"
+      },
+      "visits": []
+     },
+     {
+      "birthDate": "2012-06-08",
+      "id": 13,
+      "name": "Sly",
+      "ownerId": 10,
+      "type": {
+       "id": 1,
+       "name": "cat"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555487"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.list.emptyLastName",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners?lastName=",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 1,
+   "name": "cat"
+  },
+  "contentType": "application/json",
+  "cors": {
+   "access-control-allow-origin": "*",
+   "access-control-expose-headers": "errors, content-type"
+  },
+  "id": "cors.simple",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": {
+   "access-control-allow-methods": "POST",
+   "access-control-allow-origin": "*",
+   "access-control-expose-headers": "errors, content-type"
+  },
+  "id": "cors.preflight",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/1",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpRequestMethodNotSupportedException",
+   "type": "<base>/petclinic/api/owners/1"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "method.notAllowed",
+  "location": null,
+  "method": "PATCH",
+  "path": "/api/owners/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/oops",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "NoResourceFoundException",
+   "type": "<base>/petclinic/api/oops"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "failing.oops",
+  "location": null,
+  "method": "GET",
+  "path": "/api/oops",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/nope",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "NoResourceFoundException",
+   "type": "<base>/petclinic/api/nope"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "unknown.route",
+  "location": null,
+  "method": "GET",
+  "path": "/api/nope",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Springfield",
+   "firstName": "Ann",
+   "id": 11,
+   "lastName": "Lee",
+   "pets": [],
+   "telephone": "5551234567"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.add",
+  "location": "/api/owners/11",
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[0-9]*$\"",
+     "field": "telephone",
+     "message": "Field 'telephone' must match \"^[0-9]*$\" (rejected value: abc)",
+     "rejectedValue": "abc"
+    },
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\"",
+     "field": "firstName",
+     "message": "Field 'firstName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\" (rejected value: )",
+     "rejectedValue": ""
+    },
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}\\.?$\"",
+     "field": "lastName",
+     "message": "Field 'lastName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}\\.?$\" (rejected value: X1)",
+     "rejectedValue": "X1"
+    },
+    {
+     "defaultMessage": "size must be between 1 and 30",
+     "field": "firstName",
+     "message": "Field 'firstName' size must be between 1 and 30 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "address",
+     "message": "Field 'address' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "must not be null",
+     "field": "city",
+     "message": "Field 'city' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "must not be null",
+     "field": "lastName",
+     "message": "Field 'lastName' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "must not be null",
+     "field": "telephone",
+     "message": "Field 'telephone' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.missing",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "city",
+     "message": "Field 'city' size must be between 1 and 80 (rejected value: CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC)",
+     "rejectedValue": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.tooLong",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.malformed",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.empty",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMediaTypeNotSupportedException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.wrongMediaType",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Springfield",
+   "firstName": "Num",
+   "id": 12,
+   "lastName": "Lee",
+   "pets": [],
+   "telephone": "6085551111"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.add.numericTelephone",
+  "location": "/api/owners/12",
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\"",
+     "field": "firstName",
+     "message": "Field 'firstName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\" (rejected value: 123)",
+     "rejectedValue": "123"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.numericName",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ConstraintViolationException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.shortTelephone",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Springfield",
+   "firstName": "Bob",
+   "id": 13,
+   "lastName": "Lee",
+   "pets": [],
+   "telephone": "5551234567"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.add.extraId",
+  "location": "/api/owners/13",
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[0-9]*$\"",
+     "field": "telephone",
+     "message": "Field 'telephone' must match \"^[0-9]*$\" (rejected value: 12ab)",
+     "rejectedValue": "12ab"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/11",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "TransactionSystemException",
+   "type": "<base>/petclinic/api/owners/11"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.update.shortTelephone",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Shelbyville",
+   "firstName": "Ann",
+   "id": 11,
+   "lastName": "Lee",
+   "pets": [],
+   "telephone": "5551234567"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.get.afterUpdate",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/11",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2020-01-01",
+   "id": 14,
+   "name": "Rex",
+   "ownerId": 11,
+   "type": {
+    "id": 2,
+    "name": "dog"
+   },
+   "visits": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.pet.add",
+  "location": "/api/pets/14",
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.add.ownerMissing",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/999/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "Birth date cannot be in the future",
+     "field": "birthDate",
+     "message": "Field 'birthDate' Birth date cannot be in the future (rejected value: 2999-01-01)",
+     "rejectedValue": "2999-01-01"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.future",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "Birth date cannot be older than 50 years",
+     "field": "birthDate",
+     "message": "Field 'birthDate' Birth date cannot be older than 50 years (rejected value: 1900-01-01)",
+     "rejectedValue": "1900-01-01"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.tooOld",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "type",
+     "message": "Field 'type' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.missingType",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.badDate",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.unknownType",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "type.name",
+     "message": "Field 'type.name' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.typeNoName",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2020-01-01",
+   "id": 16,
+   "name": "Mismatch",
+   "ownerId": 11,
+   "type": {
+    "id": 3,
+    "name": "lizard"
+   },
+   "visits": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.pet.add.typeNameMismatch",
+  "location": "/api/pets/16",
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 0 and 30",
+     "field": "name",
+     "message": "Field 'name' size must be between 0 and 30 (rejected value: NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN)",
+     "rejectedValue": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.longName",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/11/pets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ConstraintViolationException",
+   "type": "<base>/petclinic/api/owners/11/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.emptyName",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2020-01-01",
+   "id": 17,
+   "name": "Stringy",
+   "ownerId": 11,
+   "type": {
+    "id": 2,
+    "name": "dog"
+   },
+   "visits": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.pet.add.typeIdAsString",
+  "location": "/api/pets/17",
+  "method": "POST",
+  "path": "/api/owners/11/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.update.petMissing",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11/pets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.pet.update.ownerMissing",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/999/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets/14",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "Birth date cannot be in the future",
+     "field": "birthDate",
+     "message": "Field 'birthDate' Birth date cannot be in the future (rejected value: 2999-01-01)",
+     "rejectedValue": "2999-01-01"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets/14"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/11/pets/14",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "TransactionSystemException",
+   "type": "<base>/petclinic/api/owners/11/pets/14"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.update.emptyName",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/11/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2020-01-01",
+   "id": 14,
+   "name": "Rexy",
+   "ownerId": 11,
+   "type": {
+    "id": 1,
+    "name": "cat"
+   },
+   "visits": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.pet.get.new",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/11/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2024-01-01",
+   "description": "checkup",
+   "id": 5,
+   "petId": 14
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.visit.add",
+  "location": "/api/visits/5",
+  "method": "POST",
+  "path": "/api/owners/11/pets/14/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2024-06-01",
+   "description": "vaccine",
+   "id": 6,
+   "petId": 14
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.visit.add.later",
+  "location": "/api/visits/6",
+  "method": "POST",
+  "path": "/api/owners/11/pets/14/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/11/pets/999/visits",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/11/pets/999/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.visit.add.petMissing",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets/999/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/11/pets/14/visits",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/11/pets/14/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.visit.add.noDate",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets/14/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/11/pets/14/visits",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 255",
+     "field": "description",
+     "message": "Field 'description' size must be between 1 and 255 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/11/pets/14/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.visit.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/11/pets/14/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2024-02-02",
+   "description": "dental",
+   "id": 9,
+   "petId": 14
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.add",
+  "location": "/api/visits/9",
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "petId",
+     "message": "Field 'petId' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.missingPetId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.petMissing",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 255",
+     "field": "description",
+     "message": "Field 'description' size must be between 1 and 255 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/visits/5",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "visits.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/visits/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/visits/5",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 255",
+     "field": "description",
+     "message": "Field 'description' size must be between 1 and 255 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/visits/5"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/visits/5",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2024-03-03",
+   "description": "updated",
+   "id": 5,
+   "petId": 14
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.get.afterUpdate",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits/5",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2020-01-01",
+   "id": 14,
+   "name": "Rexy",
+   "ownerId": 11,
+   "type": {
+    "id": 1,
+    "name": "cat"
+   },
+   "visits": [
+    {
+     "date": "2024-06-01",
+     "description": "vaccine",
+     "id": 6,
+     "petId": 14
+    },
+    {
+     "date": "2024-03-03",
+     "description": "updated",
+     "id": 5,
+     "petId": 14
+    },
+    {
+     "date": "2024-02-02",
+     "description": "dental",
+     "id": 9,
+     "petId": 14
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.get.withVisits",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.update.minimal",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pets/14",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "Birth date cannot be in the future",
+     "field": "birthDate",
+     "message": "Field 'birthDate' Birth date cannot be in the future (rejected value: 2999-05-05)",
+     "rejectedValue": "2999-05-05"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pets/14"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pets.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/pets/14",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "TransactionSystemException",
+   "type": "<base>/petclinic/api/pets/14"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pets.update.emptyName",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "birthDate": "2019-05-05",
+   "id": 14,
+   "name": "Rex3",
+   "ownerId": 11,
+   "type": {
+    "id": 2,
+    "name": "dog"
+   },
+   "visits": [
+    {
+     "date": "2024-06-01",
+     "description": "vaccine",
+     "id": 6,
+     "petId": 14
+    },
+    {
+     "date": "2024-03-03",
+     "description": "updated",
+     "id": 5,
+     "petId": 14
+    },
+    {
+     "date": "2024-02-02",
+     "description": "dental",
+     "id": 9,
+     "petId": 14
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pets.get.afterUpdate",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "visits.delete",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/visits/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "visits.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/visits/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "date": "2013-01-01",
+    "description": "rabies shot",
+    "id": 1,
+    "petId": 7
+   },
+   {
+    "date": "2013-01-02",
+    "description": "rabies shot",
+    "id": 2,
+    "petId": 8
+   },
+   {
+    "date": "2013-01-03",
+    "description": "neutered",
+    "id": 3,
+    "petId": 8
+   },
+   {
+    "date": "2013-01-04",
+    "description": "spayed",
+    "id": 4,
+    "petId": 7
+   },
+   {
+    "date": "2024-03-03",
+    "description": "updated",
+    "id": 5,
+    "petId": 14
+   },
+   {
+    "date": "2024-06-01",
+    "description": "vaccine",
+    "id": 6,
+    "petId": 14
+   },
+   {
+    "date": "2024-02-02",
+    "description": "dental",
+    "id": 9,
+    "petId": 14
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.list.afterWrites",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 7,
+   "name": "ferret"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pettypes.add",
+  "location": "/api/pettypes/7",
+  "method": "POST",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pettypes",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "name",
+     "message": "Field 'name' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pettypes"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pettypes.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pettypes.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pettypes/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pettypes/7",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "id",
+     "message": "Field 'id' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pettypes/7"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pettypes.update.noId",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pettypes/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pettypes/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pettypes/7",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "name",
+     "message": "Field 'name' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pettypes/7"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pettypes.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pettypes/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "id": 1,
+    "name": "cat"
+   },
+   {
+    "id": 2,
+    "name": "dog"
+   },
+   {
+    "id": 3,
+    "name": "lizard"
+   },
+   {
+    "id": 4,
+    "name": "snake"
+   },
+   {
+    "id": 5,
+    "name": "bird"
+   },
+   {
+    "id": 6,
+    "name": "hamster"
+   },
+   {
+    "id": 7,
+    "name": "rabbit"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "pettypes.list.afterWrites",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.delete",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/pettypes/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/pettypes/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 4,
+   "name": "oncology"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.add",
+  "location": "/api/specialties/4",
+  "method": "POST",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/specialties",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "name",
+     "message": "Field 'name' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/specialties"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "specialties.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/specialties/4",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "specialties.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/specialties/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/specialties/4",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "name",
+     "message": "Field 'name' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/specialties/4"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "specialties.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/specialties/4",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 4,
+   "name": "cardiology"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.get.afterUpdate",
+  "location": null,
+  "method": "GET",
+  "path": "/api/specialties/4",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Ann",
+   "id": 7,
+   "lastName": "Vet",
+   "specialties": [
+    {
+     "id": 4,
+     "name": "cardiology"
+    },
+    {
+     "id": 2,
+     "name": "surgery"
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.add",
+  "location": "/api/vets/7",
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Bob",
+   "id": 8,
+   "lastName": "Plain",
+   "specialties": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.add.noSpecialties",
+  "location": "/api/vets/8",
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Cid",
+   "id": 9,
+   "lastName": "Ghost",
+   "specialties": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.add.unknownSpecialty",
+  "location": "/api/vets/9",
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\"",
+     "field": "firstName",
+     "message": "Field 'firstName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\" (rejected value: A1)",
+     "rejectedValue": "A1"
+    },
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}\\.?$\"",
+     "field": "lastName",
+     "message": "Field 'lastName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}\\.?$\" (rejected value: )",
+     "rejectedValue": ""
+    },
+    {
+     "defaultMessage": "size must be between 1 and 30",
+     "field": "lastName",
+     "message": "Field 'lastName' size must be between 1 and 30 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.add.invalid",
+  "location": null,
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/vets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "vets.update.404",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/vets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/vets/7",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\"",
+     "field": "firstName",
+     "message": "Field 'firstName' must match \"^[\\p{L}]+([ '-][\\p{L}]+){0,2}$\" (rejected value: )",
+     "rejectedValue": ""
+    },
+    {
+     "defaultMessage": "size must be between 1 and 30",
+     "field": "firstName",
+     "message": "Field 'firstName' size must be between 1 and 30 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/vets/7"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.update.invalid",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/vets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Ann",
+   "id": 7,
+   "lastName": "Vet-Smith",
+   "specialties": [
+    {
+     "id": 1,
+     "name": "radiology"
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.get.afterUpdate",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "specialties.delete.inUse",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/specialties/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Helen",
+   "id": 2,
+   "lastName": "Leary",
+   "specialties": []
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.get.afterSpecialtyDelete",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/2",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "specialties.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/specialties/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "vets.delete",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/vets/7",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "vets.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/vets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "firstName": "James",
+    "id": 1,
+    "lastName": "Carter",
+    "specialties": []
+   },
+   {
+    "firstName": "Helen",
+    "id": 2,
+    "lastName": "Leary",
+    "specialties": []
+   },
+   {
+    "firstName": "Linda",
+    "id": 3,
+    "lastName": "Douglas",
+    "specialties": [
+     {
+      "id": 3,
+      "name": "dentistry"
+     },
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Rafael",
+    "id": 4,
+    "lastName": "Ortega",
+    "specialties": [
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Henry",
+    "id": 5,
+    "lastName": "Stevens",
+    "specialties": []
+   },
+   {
+    "firstName": "Sharon",
+    "id": 6,
+    "lastName": "Jenkins",
+    "specialties": []
+   },
+   {
+    "firstName": "Bob",
+    "id": 8,
+    "lastName": "Plain",
+    "specialties": []
+   },
+   {
+    "firstName": "Cid",
+    "id": 9,
+    "lastName": "Ghost",
+    "specialties": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.list.afterWrites",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.delete",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.get.afterDelete",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/14",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/pets/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.delete",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/owners/11",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/6",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/6"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.delete.withPets",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/owners/6",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "date": "2013-01-01",
+   "description": "rabies shot",
+   "id": 1,
+   "petId": 7
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "visits.get.cascadeDeleted",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.delete.404",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/owners/999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.delete.inUse",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/pettypes/4",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.get.cascadeDeletedByType",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/6",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.delete.exclusiveType",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/owners/2",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pettypes.get.afterOwnerDelete",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes/6",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "owners.delete.sharedType",
+  "location": null,
+  "method": "DELETE",
+  "path": "/api/owners/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "pets.get.sameTypeOtherOwner",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets/13",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "address": "2693 Commerce St.",
+    "city": "McFarland",
+    "firstName": "Eduardo",
+    "id": 3,
+    "lastName": "Rodriquez",
+    "pets": [],
+    "telephone": "6085558763"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [],
+    "telephone": "6085553198"
+   },
+   {
+    "address": "2387 S. Fair Way",
+    "city": "Madison",
+    "firstName": "Peter",
+    "id": 5,
+    "lastName": "McTavish",
+    "pets": [],
+    "telephone": "6085552765"
+   },
+   {
+    "address": "105 N. Lake St.",
+    "city": "Monona",
+    "firstName": "Jean",
+    "id": 6,
+    "lastName": "Coleman",
+    "pets": [],
+    "telephone": "6085552654"
+   },
+   {
+    "address": "1450 Oak Blvd.",
+    "city": "Monona",
+    "firstName": "Jeff",
+    "id": 7,
+    "lastName": "Black",
+    "pets": [
+     {
+      "birthDate": "2011-08-06",
+      "id": 9,
+      "name": "Lucky",
+      "ownerId": 7,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555387"
+   },
+   {
+    "address": "345 Maple St.",
+    "city": "Madison",
+    "firstName": "Maria",
+    "id": 8,
+    "lastName": "Escobito",
+    "pets": [],
+    "telephone": "6085557683"
+   },
+   {
+    "address": "2749 Blackhawk Trail",
+    "city": "Madison",
+    "firstName": "David",
+    "id": 9,
+    "lastName": "Schroeder",
+    "pets": [
+     {
+      "birthDate": "2010-03-09",
+      "id": 11,
+      "name": "Freddy",
+      "ownerId": 9,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085559435"
+   },
+   {
+    "address": "2335 Independence La.",
+    "city": "Waunakee",
+    "firstName": "Carlos",
+    "id": 10,
+    "lastName": "Estaban",
+    "pets": [],
+    "telephone": "6085555487"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Num",
+    "id": 12,
+    "lastName": "Lee",
+    "pets": [],
+    "telephone": "6085551111"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Bob",
+    "id": 13,
+    "lastName": "Lee",
+    "pets": [],
+    "telephone": "5551234567"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.list.afterDeletes",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "secret",
+   "roles": [
+    {
+     "name": "ROLE_OWNER_ADMIN"
+    }
+   ],
+   "username": "jdoe"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "secret",
+   "roles": [
+    {
+     "name": "ROLE_ADMIN"
+    },
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "vetboss"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.prefixedRole",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "other",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "jdoe"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.duplicate",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.noEnabled",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "roles[0].name",
+     "message": "Field 'roles[0].name' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.emptyRoleName",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "IllegalArgumentException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.noRoles",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "username",
+     "message": "Field 'username' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.missingUsername",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.none",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.wrongPassword",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": [
+   {
+    "firstName": "James",
+    "id": 1,
+    "lastName": "Carter",
+    "specialties": []
+   },
+   {
+    "firstName": "Helen",
+    "id": 2,
+    "lastName": "Leary",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Linda",
+    "id": 3,
+    "lastName": "Douglas",
+    "specialties": [
+     {
+      "id": 3,
+      "name": "dentistry"
+     },
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Rafael",
+    "id": 4,
+    "lastName": "Ortega",
+    "specialties": [
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Henry",
+    "id": 5,
+    "lastName": "Stevens",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Sharon",
+    "id": 6,
+    "lastName": "Jenkins",
+    "specialties": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.admin.vets",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "110 W. Liberty St.",
+   "city": "Madison",
+   "firstName": "George",
+   "id": 1,
+   "lastName": "Franklin",
+   "pets": [
+    {
+     "birthDate": "2010-09-07",
+     "id": 1,
+     "name": "Leo",
+     "ownerId": 1,
+     "type": {
+      "id": 1,
+      "name": "cat"
+     },
+     "visits": []
+    }
+   ],
+   "telephone": "6085551023"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.admin.owners",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "$2a$10$9.K7vzaGAEyTLUt3reHWme1tXiaspQaIcEi9F91/qRzYtUXVrqVUe",
+   "roles": [
+    {
+     "name": "ROLE_OWNER_ADMIN"
+    }
+   ],
+   "username": "owneronly"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.admin.createOwnerOnlyUser",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "110 W. Liberty St.",
+   "city": "Madison",
+   "firstName": "George",
+   "id": 1,
+   "lastName": "Franklin",
+   "pets": [
+    {
+     "birthDate": "2010-09-07",
+     "id": 1,
+     "name": "Leo",
+     "ownerId": 1,
+     "type": {
+      "id": 1,
+      "name": "cat"
+     },
+     "visits": []
+    }
+   ],
+   "telephone": "6085551023"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.ownerAdmin.owners",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "id": 1,
+    "name": "cat"
+   },
+   {
+    "id": 2,
+    "name": "dog"
+   },
+   {
+    "id": 3,
+    "name": "lizard"
+   },
+   {
+    "id": 4,
+    "name": "snake"
+   },
+   {
+    "id": 5,
+    "name": "bird"
+   },
+   {
+    "id": 6,
+    "name": "hamster"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.ownerAdmin.pettypes",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "AuthorizationDeniedException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.vets.forbidden",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/pettypes",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "AuthorizationDeniedException",
+   "type": "<base>/petclinic/api/pettypes"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.addPetType.forbidden",
+  "location": null,
+  "method": "POST",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "AuthorizationDeniedException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.addUser.forbidden",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": false,
+   "password": "$2a$10$9.K7vzaGAEyTLUt3reHWme1tXiaspQaIcEi9F91/qRzYtUXVrqVUe",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "disabled"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.admin.createDisabledUser",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.disabledUser",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "pw",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "plain"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.admin.createPlainPasswordUser",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.plainPasswordUser",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.none.unknownRoute",
+  "location": null,
+  "method": "GET",
+  "path": "/api/nope",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.none.health",
+  "location": null,
+  "method": "GET",
+  "path": "/actuator/health",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "auth.badBase64",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 401,
+  "target": "secure",
+  "wwwAuthenticate": "Basic realm=\"Realm\""
+ },
+ {
+  "body": [
+   {
+    "firstName": "James",
+    "id": 1,
+    "lastName": "Carter",
+    "specialties": []
+   },
+   {
+    "firstName": "Helen",
+    "id": 2,
+    "lastName": "Leary",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Linda",
+    "id": 3,
+    "lastName": "Douglas",
+    "specialties": [
+     {
+      "id": 3,
+      "name": "dentistry"
+     },
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Rafael",
+    "id": 4,
+    "lastName": "Ortega",
+    "specialties": [
+     {
+      "id": 2,
+      "name": "surgery"
+     }
+    ]
+   },
+   {
+    "firstName": "Henry",
+    "id": 5,
+    "lastName": "Stevens",
+    "specialties": [
+     {
+      "id": 1,
+      "name": "radiology"
+     }
+    ]
+   },
+   {
+    "firstName": "Sharon",
+    "id": 6,
+    "lastName": "Jenkins",
+    "specialties": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "auth.lowercaseScheme",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "firstName",
+     "message": "Field 'firstName' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "must not be null",
+     "field": "lastName",
+     "message": "Field 'lastName' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "must not be null",
+     "field": "specialties",
+     "message": "Field 'specialties' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.invalidBodyOnVetEndpoint",
+  "location": null,
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/vets/abc",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentTypeMismatchException",
+   "type": "<base>/petclinic/api/vets/abc"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.badIdOnVetEndpoint",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/abc",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/vets/-1",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "AuthorizationDeniedException",
+   "type": "<base>/petclinic/api/vets/-1"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "auth.ownerAdmin.negativeIdOnVetEndpoint",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/-1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "secure",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "groups": [
+    "liveness",
+    "readiness"
+   ],
+   "status": "UP"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "health",
+  "location": null,
+  "method": "GET",
+  "path": "/actuator/health",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "groups": [
+    "liveness",
+    "readiness"
+   ],
+   "status": "UP"
+  },
+  "contentType": "application/vnd.spring-boot.actuator.v3+json",
+  "cors": null,
+  "id": "health.noAccept",
+  "location": null,
+  "method": "GET",
+  "path": "/actuator/health",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "status": "UP"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "health.liveness",
+  "location": null,
+  "method": "GET",
+  "path": "/actuator/health/liveness",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "health.unknownGroup",
+  "location": null,
+  "method": "GET",
+  "path": "/actuator/health/nope",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "head.request",
+  "location": null,
+  "method": "HEAD",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "options.plain",
+  "location": null,
+  "method": "OPTIONS",
+  "path": "/api/pettypes",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/-1",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ConstraintViolationException",
+   "type": "<base>/petclinic/api/owners/-1"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.get.negativeId",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/-1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/99999999999",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentTypeMismatchException",
+   "type": "<base>/petclinic/api/owners/99999999999"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.get.overflowId",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/99999999999",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "2693 Commerce St.",
+   "city": "McFarland",
+   "firstName": "Eduardo",
+   "id": 3,
+   "lastName": "Rodriquez",
+   "pets": [],
+   "telephone": "6085558763"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.get.plusSign",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/+3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.trailingGarbage",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.nullBody",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.arrayBody",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.objectTelephone",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[0-9]*$\"",
+     "field": "telephone",
+     "message": "Field 'telephone' must match \"^[0-9]*$\" (rejected value: true)",
+     "rejectedValue": "true"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.booleanTelephone",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must match \"^[0-9]*$\"",
+     "field": "telephone",
+     "message": "Field 'telephone' must match \"^[0-9]*$\" (rejected value: 1.5)",
+     "rejectedValue": "1.5"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.floatTelephone",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "firstName",
+     "message": "Field 'firstName' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.uppercaseKey",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMediaTypeNotSupportedException",
+   "type": "<base>/petclinic/api/owners"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.add.noContentType",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Springfield",
+   "firstName": "Charset",
+   "id": 14,
+   "lastName": "Lee",
+   "pets": [],
+   "telephone": "5551234567"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.add.charset",
+  "location": "/api/owners/14",
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "1 Main St",
+   "city": "Springfield",
+   "firstName": "Zo\u00eb",
+   "id": 15,
+   "lastName": "O'Neil-Smith",
+   "pets": [],
+   "telephone": "5551234567"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "owners.add.unicodeName",
+  "location": "/api/owners/15",
+  "method": "POST",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.dateTime",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.dateArray",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "birthDate",
+     "message": "Field 'birthDate' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.emptyDate",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.floatTypeId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "type.id",
+     "message": "Field 'type.id' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.emptyTypeId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must be greater than or equal to 0",
+     "field": "type.id",
+     "message": "Field 'type.id' must be greater than or equal to 0 (rejected value: -1)",
+     "rejectedValue": "-1"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.negativeTypeId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/owners/3/pets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "HttpMessageNotReadableException",
+   "type": "<base>/petclinic/api/owners/3/pets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "owners.pet.add.typeAsString",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pets/3",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "visits[0].petId",
+     "message": "Field 'visits[0].petId' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    },
+    {
+     "defaultMessage": "size must be between 1 and 255",
+     "field": "visits[0].description",
+     "message": "Field 'visits[0].description' size must be between 1 and 255 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pets/3"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pets.update.invalidVisits",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/pettypes/2",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must be greater than or equal to 0",
+     "field": "id",
+     "message": "Field 'id' must be greater than or equal to 0 (rejected value: -1)",
+     "rejectedValue": "-1"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/pettypes/2"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "pettypes.update.negativeId",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pettypes/2",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must be greater than or equal to 0",
+     "field": "petId",
+     "message": "Field 'petId' must be greater than or equal to 0 (rejected value: -1)",
+     "rejectedValue": "-1"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.negativePetId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must be greater than or equal to 0",
+     "field": "id",
+     "message": "Field 'id' must be greater than or equal to 0 (rejected value: -1)",
+     "rejectedValue": "-1"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.negativeId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ObjectOptimisticLockingFailureException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.existingId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "visits.get.afterMerge",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits/1",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ObjectOptimisticLockingFailureException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.existingIdMissingPet",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/visits",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ObjectOptimisticLockingFailureException",
+   "type": "<base>/petclinic/api/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "visits.add.unknownId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "id": 2,
+   "name": "surgery"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "specialties.add.existingId",
+  "location": "/api/specialties/2",
+  "method": "POST",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/specialties",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ObjectOptimisticLockingFailureException",
+   "type": "<base>/petclinic/api/specialties"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "specialties.add.unknownId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/specialties",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must be greater than or equal to 0",
+     "field": "id",
+     "message": "Field 'id' must be greater than or equal to 0 (rejected value: -1)",
+     "rejectedValue": "-1"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/specialties"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "specialties.add.negativeId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/specialties",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Linda",
+   "id": 3,
+   "lastName": "Douglas",
+   "specialties": [
+    {
+     "id": 2,
+     "name": "surgery"
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.add.existingId",
+  "location": "/api/vets/3",
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "firstName": "Linda",
+   "id": 3,
+   "lastName": "Douglas",
+   "specialties": [
+    {
+     "id": 2,
+     "name": "surgery"
+    }
+   ]
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "vets.get.afterMerge",
+  "location": null,
+  "method": "GET",
+  "path": "/api/vets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "ObjectOptimisticLockingFailureException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.add.unknownId",
+  "location": null,
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "specialties",
+     "message": "Field 'specialties' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.add.missingSpecialties",
+  "location": null,
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/vets",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "NullPointerException",
+   "type": "<base>/petclinic/api/vets"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.add.nullSpecialty",
+  "location": null,
+  "method": "POST",
+  "path": "/api/vets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/vets/3",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "must not be null",
+     "field": "specialties[0].name",
+     "message": "Field 'specialties[0].name' must not be null (rejected value: null)",
+     "rejectedValue": "null"
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/vets/3"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "vets.update.specialtyNoName",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/vets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "x",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "uuuuuuuuuuuuuuuuuuuuu"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.longUsername",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "x",
+   "roles": [
+    {
+     "name": "ROLE_RRRRRRRRRRRRRRRR"
+    }
+   ],
+   "username": "longrole"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.longRole",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The request contains invalid or missing parameters",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [
+    {
+     "defaultMessage": "size must be between 1 and 80",
+     "field": "password",
+     "message": "Field 'password' size must be between 1 and 80 (rejected value: )",
+     "rejectedValue": ""
+    }
+   ],
+   "status": 400,
+   "timestamp": "<timestamp>",
+   "title": "MethodArgumentNotValidException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.emptyPassword",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 400,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "x",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "strbool"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.stringEnabled",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "enabled": true,
+   "password": "x",
+   "roles": [
+    {
+     "name": "ROLE_VET_ADMIN"
+    }
+   ],
+   "username": "intbool"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "users.add.intEnabled",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 201,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "An unexpected error occurred while processing your request",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [],
+   "status": 500,
+   "timestamp": "<timestamp>",
+   "title": "NullPointerException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.nullRole",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 500,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/users",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/users"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "users.add.duplicateRoleInRequest",
+  "location": null,
+  "method": "POST",
+  "path": "/api/users",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/3/pets/3/visits",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/3/pets/3/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "nullDate.visit.dated",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets/3/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "detail": "The requested resource could not be processed due to a data constraint violation",
+   "instance": "/petclinic/api/owners/3/pets/3/visits",
+   "schemaValidationErrors": [],
+   "status": 404,
+   "timestamp": "<timestamp>",
+   "title": "DataIntegrityViolationException",
+   "type": "<base>/petclinic/api/owners/3/pets/3/visits"
+  },
+  "contentType": "application/problem+json",
+  "cors": null,
+  "id": "nullDate.visit.undated",
+  "location": null,
+  "method": "POST",
+  "path": "/api/owners/3/pets/3/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": {
+   "address": "2693 Commerce St.",
+   "city": "McFarland",
+   "firstName": "Eduardo",
+   "id": 3,
+   "lastName": "Rodriquez",
+   "pets": [],
+   "telephone": "6085558763"
+  },
+  "contentType": "application/json",
+  "cors": null,
+  "id": "nullDate.owners.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": "application/json",
+  "cors": null,
+  "id": "nullDate.owners.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 204,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "nullDate.owners.pet.get",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners/3/pets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "nullDate.owners.pet.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/owners/3/pets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "nullDate.pets.update",
+  "location": null,
+  "method": "PUT",
+  "path": "/api/pets/3",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "address": "2693 Commerce St.",
+    "city": "McFarland",
+    "firstName": "Eduardo",
+    "id": 3,
+    "lastName": "Rodriquez",
+    "pets": [],
+    "telephone": "6085558763"
+   },
+   {
+    "address": "563 Friendly St.",
+    "city": "Windsor",
+    "firstName": "Harold",
+    "id": 4,
+    "lastName": "Davis",
+    "pets": [],
+    "telephone": "6085553198"
+   },
+   {
+    "address": "2387 S. Fair Way",
+    "city": "Madison",
+    "firstName": "Peter",
+    "id": 5,
+    "lastName": "McTavish",
+    "pets": [],
+    "telephone": "6085552765"
+   },
+   {
+    "address": "105 N. Lake St.",
+    "city": "Monona",
+    "firstName": "Jean",
+    "id": 6,
+    "lastName": "Coleman",
+    "pets": [],
+    "telephone": "6085552654"
+   },
+   {
+    "address": "1450 Oak Blvd.",
+    "city": "Monona",
+    "firstName": "Jeff",
+    "id": 7,
+    "lastName": "Black",
+    "pets": [
+     {
+      "birthDate": "2011-08-06",
+      "id": 9,
+      "name": "Lucky",
+      "ownerId": 7,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085555387"
+   },
+   {
+    "address": "345 Maple St.",
+    "city": "Madison",
+    "firstName": "Maria",
+    "id": 8,
+    "lastName": "Escobito",
+    "pets": [],
+    "telephone": "6085557683"
+   },
+   {
+    "address": "2749 Blackhawk Trail",
+    "city": "Madison",
+    "firstName": "David",
+    "id": 9,
+    "lastName": "Schroeder",
+    "pets": [
+     {
+      "birthDate": "2010-03-09",
+      "id": 11,
+      "name": "Freddy",
+      "ownerId": 9,
+      "type": {
+       "id": 5,
+       "name": "bird"
+      },
+      "visits": []
+     }
+    ],
+    "telephone": "6085559435"
+   },
+   {
+    "address": "2335 Independence La.",
+    "city": "Waunakee",
+    "firstName": "Carlos",
+    "id": 10,
+    "lastName": "Estaban",
+    "pets": [],
+    "telephone": "6085555487"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Num",
+    "id": 12,
+    "lastName": "Lee",
+    "pets": [],
+    "telephone": "6085551111"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Bob",
+    "id": 13,
+    "lastName": "Lee",
+    "pets": [],
+    "telephone": "5551234567"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Charset",
+    "id": 14,
+    "lastName": "Lee",
+    "pets": [],
+    "telephone": "5551234567"
+   },
+   {
+    "address": "1 Main St",
+    "city": "Springfield",
+    "firstName": "Zo\u00eb",
+    "id": 15,
+    "lastName": "O'Neil-Smith",
+    "pets": [],
+    "telephone": "5551234567"
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "nullDate.owners.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/owners",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": [
+   {
+    "birthDate": "2011-08-06",
+    "id": 9,
+    "name": "Lucky",
+    "ownerId": 7,
+    "type": {
+     "id": 5,
+     "name": "bird"
+    },
+    "visits": []
+   },
+   {
+    "birthDate": "2010-03-09",
+    "id": 11,
+    "name": "Freddy",
+    "ownerId": 9,
+    "type": {
+     "id": 5,
+     "name": "bird"
+    },
+    "visits": []
+   }
+  ],
+  "contentType": "application/json",
+  "cors": null,
+  "id": "nullDate.pets.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/pets",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 200,
+  "target": "open",
+  "wwwAuthenticate": null
+ },
+ {
+  "body": null,
+  "contentType": null,
+  "cors": null,
+  "id": "nullDate.visits.list",
+  "location": null,
+  "method": "GET",
+  "path": "/api/visits",
+  "securityHeaders": {
+   "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+   "expires": "0",
+   "pragma": "no-cache",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "SAMEORIGIN",
+   "x-xss-protection": "0"
+  },
+  "status": 404,
+  "target": "open",
+  "wwwAuthenticate": null
+ }
+]

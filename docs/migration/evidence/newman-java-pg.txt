@@ -1,0 +1,58 @@
+newman
+
+Petclinic - Non Regression Tests
+
+❏ 01 - First Visit
+↳ Register a Owner
+  POST http://localhost:9966/petclinic/api/owners [201 Created, 603B, 172ms]
+  ✓  Owner created successfully
+  ✓  Owner data contains a ID and firstName is equal to the expected?
+
+↳ Register a Pet's Owner
+  POST http://localhost:9966/petclinic/api/owners/11/pets [201 Created, 560B, 80ms]
+  ✓  Pet created successfully
+  ✓  Pet data contains a ID and OwnerId is equal to the expected?
+
+↳ Schedule a Visit
+  POST http://localhost:9966/petclinic/api/owners/11/pets/14/visits [201 Created, 530B, 16ms]
+  ✓  Visit registered successfully
+  ✓  Visit register contains a ID , petId is equal to the expected? Date matches to the expected?
+
+❏ 02 - Returning Customer
+↳ Update Owner Registration
+  PUT http://localhost:9966/petclinic/api/owners/11 [204 No Content, 409B, 30ms]
+  ✓  Owner updated successfully
+
+↳ Confirming the Update
+  GET http://localhost:9966/petclinic/api/owners/11 [200 OK, 735B, 9ms]
+  ✓  GET Owner returns status 200
+  ✓  Owner data is equal to first and lastName expected?
+
+↳ Update the Pet's Owner Registration
+  PUT http://localhost:9966/petclinic/api/owners/11/pets/14 [204 No Content, 377B, 25ms]
+  ✓  Pet updated successfully
+
+↳ Schedule a New Visit
+  POST http://localhost:9966/petclinic/api/owners/11/pets/14/visits [201 Created, 530B, 9ms]
+  ✓  Visit registered successfully
+  ✓  Visit register contains a ID , petId is equal to the expected? Date matches to the expected?
+
+┌─────────────────────────┬───────────────────┬──────────────────┐
+│                         │          executed │           failed │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              iterations │                 1 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│                requests │                 7 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│            test-scripts │                21 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│      prerequest-scripts │                14 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              assertions │                12 │                0 │
+├─────────────────────────┴───────────────────┴──────────────────┤
+│ total run duration: 502ms                                      │
+├────────────────────────────────────────────────────────────────┤
+│ total data received: 693B (approx)                             │
+├────────────────────────────────────────────────────────────────┤
+│ average response time: 48ms [min: 9ms, max: 172ms, s.d.: 55ms] │
+└────────────────────────────────────────────────────────────────┘
