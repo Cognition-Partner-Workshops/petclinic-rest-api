@@ -1,0 +1,22 @@
+# docker/measure.sh on 8 vCPU / 31 GB RAM, Docker 29.10.0, 2026-12-11
+## image size (docker image inspect .Size)
+springcommunity/spring-petclinic-rest:latest 575.4 MB
+petclinic-go:latest 21.6 MB
+## java startup (ms, 5 runs)
+4307
+4021
+4779
+4225
+4064
+## java memory idle (30 s after ready): 379.9MiB
+5000 requests, 0 non-200, 3.6s
+## java memory after 5000 requests: 414.1MiB
+## go startup (ms, 5 runs)
+338
+286
+260
+267
+443
+## go memory idle (30 s after ready): 2.488MiB
+5000 requests, 0 non-200, 1.8s
+## go memory after 5000 requests: 8.766MiB
