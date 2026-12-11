@@ -189,9 +189,39 @@ func TestCORS(t *testing.T) {
 	}
 }
 
+func TestSecurityHeaders(t *testing.T) {
+	for secure, frame := range map[bool]string{false: "SAMEORIGIN", true: "DENY"} {
+		srv := newServer(t, secure)
+		for _, path := range []string{"/api/pettypes", "/api/nope"} {
+			got := do(t, srv, "GET", path, "")
+			if got.header.Get("X-Frame-Options") != frame || got.header.Get("X-Content-Type-Options") != "nosniff" ||
+				got.header.Get("Cache-Control") != "no-cache, no-store, max-age=0, must-revalidate" {
+				t.Errorf("secure=%v %s: %v", secure, path, got.header)
+			}
+		}
+	}
+}
+
 func TestHealth(t *testing.T) {
 	srv := newServer(t, false)
-	if got := do(t, srv, "GET", "/actuator/health", ""); got.status != 200 || got.raw != `{"status":"UP"}` {
-		t.Fatalf("%d %s", got.status, got.raw)
+	for accept, want := range map[string]string{
+		"":                             "application/vnd.spring-boot.actuator.v3+json",
+		"application/json":             "application/json",
+		"application/json, text/plain": "application/json",
+		"text/html,*/*;q=0.8":          "application/vnd.spring-boot.actuator.v3+json",
+	} {
+		got := do(t, srv, "GET", "/actuator/health", "", "Accept", accept)
+		if got.status != 200 || got.header.Get("Content-Type") != want || got.raw != `{"groups":["liveness","readiness"],"status":"UP"}` {
+			t.Errorf("Accept %q: %d %s %s", accept, got.status, got.header.Get("Content-Type"), got.raw)
+		}
+	}
+	if got := do(t, srv, "GET", "/actuator/health", "", "Accept", "text/plain"); got.status != 500 || got.body["title"] != "HttpMediaTypeNotAcceptableException" {
+		t.Errorf("text/plain: %d %s", got.status, got.raw)
+	}
+	if got := do(t, srv, "GET", "/actuator/health/liveness", ""); got.status != 200 || got.raw != `{"status":"UP"}` {
+		t.Errorf("liveness: %d %s", got.status, got.raw)
+	}
+	if got := do(t, srv, "GET", "/actuator/health/nope", ""); got.status != 404 || got.raw != "" {
+		t.Errorf("unknown group: %d %s", got.status, got.raw)
 	}
 }

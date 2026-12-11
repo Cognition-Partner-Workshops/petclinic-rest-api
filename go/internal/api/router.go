@@ -5,6 +5,8 @@ import (
 	"encoding/base64"
 	"log/slog"
 	"net/http"
+	"sort"
+	"strconv"
 	"strings"
 
 	"github.com/go-chi/chi/v5"
@@ -43,6 +45,7 @@ type Options struct {
 func NewRouter(opt Options) http.Handler {
 	h := NewHandler(opt.Clinic, opt.Users, opt.Log, opt.SecurityEnabled)
 	root := chi.NewRouter()
+	root.Use(securityHeaders(opt.SecurityEnabled))
 	root.Use(recoverer(opt.Log))
 	if opt.SecurityEnabled {
 		root.Use(basicAuth(opt.Users, opt.Log))
@@ -63,7 +66,8 @@ func NewRouter(opt Options) http.Handler {
 	})
 
 	mount := func(r chi.Router) {
-		r.Get("/actuator/health", health(opt.DB))
+		r.Get("/actuator/health", health(opt.DB, opt.Log, true))
+		r.Get("/actuator/health/{group}", healthGroup(opt.DB, opt.Log))
 		r.Route("/api", func(r chi.Router) {
 			r.Group(func(r chi.Router) {
 				r.Use(cors)
@@ -124,14 +128,98 @@ func routes(r chi.Router, h *Handler) {
 	// NoResourceFoundException), so it is deliberately not routed here either.
 }
 
-func health(db Pinger) http.HandlerFunc {
-	return func(w http.ResponseWriter, r *http.Request) {
-		status, code := "UP", http.StatusOK
-		if err := db.Ping(r.Context()); err != nil {
-			status, code = "DOWN", http.StatusServiceUnavailable
-		}
-		writeBody(w, code, "application/vnd.spring-boot.actuator.v3+json", map[string]string{"status": status})
+// securityHeaders adds the response headers Spring Security writes on every response. The
+// security-disabled Java config relaxes X-Frame-Options to SAMEORIGIN.
+func securityHeaders(securityEnabled bool) func(http.Handler) http.Handler {
+	frameOptions := "SAMEORIGIN"
+	if securityEnabled {
+		frameOptions = "DENY"
 	}
+	return func(next http.Handler) http.Handler {
+		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			h := w.Header()
+			h.Set("X-Content-Type-Options", "nosniff")
+			h.Set("X-XSS-Protection", "0")
+			h.Set("Cache-Control", "no-cache, no-store, max-age=0, must-revalidate")
+			h.Set("Pragma", "no-cache")
+			h.Set("Expires", "0")
+			h.Set("X-Frame-Options", frameOptions)
+			next.ServeHTTP(w, r)
+		})
+	}
+}
+
+const actuatorV3 = "application/vnd.spring-boot.actuator.v3+json"
+
+// health mirrors Spring Boot actuator: the root lists the liveness/readiness groups, and the body is
+// served as the actuator media type unless the client asks for plain application/json.
+func health(db Pinger, log *slog.Logger, root bool) http.HandlerFunc {
+	return func(w http.ResponseWriter, r *http.Request) {
+		contentType, ok := negotiateActuator(r.Header.Get("Accept"))
+		if !ok {
+			writeError(w, r, log, apperr.New("HttpMediaTypeNotAcceptableException"))
+			return
+		}
+		body := map[string]any{"status": "UP"}
+		code := http.StatusOK
+		if err := db.Ping(r.Context()); err != nil {
+			body["status"], code = "DOWN", http.StatusServiceUnavailable
+		}
+		if root {
+			body["groups"] = []string{"liveness", "readiness"}
+		}
+		writeBody(w, code, contentType, body)
+	}
+}
+
+func healthGroup(db Pinger, log *slog.Logger) http.HandlerFunc {
+	group := health(db, log, false)
+	return func(w http.ResponseWriter, r *http.Request) {
+		switch chi.URLParam(r, "group") {
+		case "liveness", "readiness":
+			group(w, r)
+		default:
+			w.Header().Set("Content-Length", "0")
+			w.WriteHeader(http.StatusNotFound)
+		}
+	}
+}
+
+// negotiateActuator picks the response type the way Spring does for actuator endpoints: highest
+// quality first, ties in listed order; wildcards resolve to the actuator media type.
+func negotiateActuator(accept string) (string, bool) {
+	if strings.TrimSpace(accept) == "" {
+		return actuatorV3, true
+	}
+	type rangeQ struct {
+		media string
+		q     float64
+	}
+	var ranges []rangeQ
+	for _, part := range strings.Split(accept, ",") {
+		fields := strings.Split(part, ";")
+		rq := rangeQ{media: strings.ToLower(strings.TrimSpace(fields[0])), q: 1}
+		for _, f := range fields[1:] {
+			if k, v, ok := strings.Cut(strings.TrimSpace(f), "="); ok && strings.TrimSpace(k) == "q" {
+				if q, err := strconv.ParseFloat(strings.TrimSpace(v), 64); err == nil {
+					rq.q = q
+				}
+			}
+		}
+		if rq.q > 0 {
+			ranges = append(ranges, rq)
+		}
+	}
+	sort.SliceStable(ranges, func(i, j int) bool { return ranges[i].q > ranges[j].q })
+	for _, rq := range ranges {
+		switch rq.media {
+		case actuatorV3, "*/*", "application/*":
+			return actuatorV3, true
+		case "application/json":
+			return "application/json", true
+		}
+	}
+	return "", false
 }
 
 // basicAuth is Spring Security's httpBasic() + jdbcAuthentication(): any failure answers 401 with an

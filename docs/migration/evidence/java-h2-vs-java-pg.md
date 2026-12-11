@@ -154,5 +154,71 @@
 | 152 | `auth.admin.createPlainPasswordUser` | `POST /api/users` | 201 body | 201 body | MATCH |  |
 | 153 | `auth.plainPasswordUser` | `GET /api/vets` | 401 | 401 | MATCH |  |
 | 154 | `auth.none.unknownRoute` | `GET /api/nope` | 401 | 401 | MATCH |  |
+| 155 | `auth.none.health` | `GET /actuator/health` | 401 | 401 | MATCH |  |
+| 156 | `auth.badBase64` | `GET /api/vets` | 401 | 401 | MATCH |  |
+| 157 | `auth.lowercaseScheme` | `GET /api/vets` | 200 [6] | 200 [8] | DIFF | body |
+| 158 | `auth.ownerAdmin.invalidBodyOnVetEndpoint` | `POST /api/vets` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 159 | `auth.ownerAdmin.badIdOnVetEndpoint` | `GET /api/vets/abc` | 500 problem:MethodArgumentTypeMismatchException | 500 problem:MethodArgumentTypeMismatchException | MATCH |  |
+| 160 | `auth.ownerAdmin.negativeIdOnVetEndpoint` | `GET /api/vets/-1` | 500 problem:AuthorizationDeniedException | 500 problem:AuthorizationDeniedException | MATCH |  |
+| 161 | `health` | `GET /actuator/health` | 200 body | 200 body | MATCH |  |
+| 162 | `health.noAccept` | `GET /actuator/health` | 200 body | 200 body | MATCH |  |
+| 163 | `health.liveness` | `GET /actuator/health/liveness` | 200 body | 200 body | MATCH |  |
+| 164 | `health.unknownGroup` | `GET /actuator/health/nope` | 404 | 404 | MATCH |  |
+| 165 | `head.request` | `HEAD /api/pettypes` | 200 | 200 | MATCH |  |
+| 166 | `options.plain` | `OPTIONS /api/pettypes` | 200 | 200 | MATCH |  |
+| 167 | `owners.get.negativeId` | `GET /api/owners/-1` | 500 problem:ConstraintViolationException | 500 problem:ConstraintViolationException | MATCH |  |
+| 168 | `owners.get.overflowId` | `GET /api/owners/99999999999` | 500 problem:MethodArgumentTypeMismatchException | 500 problem:MethodArgumentTypeMismatchException | MATCH |  |
+| 169 | `owners.get.plusSign` | `GET /api/owners/+3` | 200 body | 200 body | DIFF | body |
+| 170 | `owners.add.trailingGarbage` | `POST /api/owners` | 500 problem:HttpMessageNotReadableException | 500 problem:HttpMessageNotReadableException | MATCH |  |
+| 171 | `owners.add.nullBody` | `POST /api/owners` | 500 problem:HttpMessageNotReadableException | 500 problem:HttpMessageNotReadableException | MATCH |  |
+| 172 | `owners.add.arrayBody` | `POST /api/owners` | 500 problem:HttpMessageNotReadableException | 500 problem:HttpMessageNotReadableException | MATCH |  |
+| 173 | `owners.add.objectTelephone` | `POST /api/owners` | 500 problem:HttpMessageNotReadableException | 500 problem:HttpMessageNotReadableException | MATCH |  |
+| 174 | `owners.add.booleanTelephone` | `POST /api/owners` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 175 | `owners.add.floatTelephone` | `POST /api/owners` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 176 | `owners.add.uppercaseKey` | `POST /api/owners` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 177 | `owners.add.noContentType` | `POST /api/owners` | 500 problem:HttpMediaTypeNotSupportedException | 500 problem:HttpMediaTypeNotSupportedException | MATCH |  |
+| 178 | `owners.add.charset` | `POST /api/owners` | 201 body | 201 body | MATCH |  |
+| 179 | `owners.add.unicodeName` | `POST /api/owners` | 201 body | 201 body | MATCH |  |
+| 180 | `owners.pet.add.dateTime` | `POST /api/owners/3/pets` | 404 problem:DataIntegrityViolationException | 201 body | DIFF | status, contentType, location, body |
+| 181 | `owners.pet.add.dateArray` | `POST /api/owners/3/pets` | 404 problem:DataIntegrityViolationException | 201 body | DIFF | status, contentType, location, body |
+| 182 | `owners.pet.add.emptyDate` | `POST /api/owners/3/pets` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 183 | `owners.pet.add.floatTypeId` | `POST /api/owners/3/pets` | 404 problem:DataIntegrityViolationException | 201 body | DIFF | status, contentType, location, body |
+| 184 | `owners.pet.add.emptyTypeId` | `POST /api/owners/3/pets` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 185 | `owners.pet.add.negativeTypeId` | `POST /api/owners/3/pets` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 186 | `owners.pet.add.typeAsString` | `POST /api/owners/3/pets` | 500 problem:HttpMessageNotReadableException | 500 problem:HttpMessageNotReadableException | MATCH |  |
+| 187 | `pets.update.invalidVisits` | `PUT /api/pets/3` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 188 | `pettypes.update.negativeId` | `PUT /api/pettypes/2` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 189 | `visits.add.negativePetId` | `POST /api/visits` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 190 | `visits.add.negativeId` | `POST /api/visits` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 191 | `visits.add.existingId` | `POST /api/visits` | 500 problem:ObjectOptimisticLockingFailureException | 201 body | DIFF | status, contentType, location, body |
+| 192 | `visits.get.afterMerge` | `GET /api/visits/1` | 404 | 200 body | DIFF | status, contentType, body |
+| 193 | `visits.add.existingIdMissingPet` | `POST /api/visits` | 500 problem:ObjectOptimisticLockingFailureException | 500 problem:ObjectRetrievalFailureException | DIFF | body |
+| 194 | `visits.add.unknownId` | `POST /api/visits` | 500 problem:ObjectOptimisticLockingFailureException | 500 problem:ObjectOptimisticLockingFailureException | MATCH |  |
+| 195 | `specialties.add.existingId` | `POST /api/specialties` | 201 body | 201 body | MATCH |  |
+| 196 | `specialties.add.unknownId` | `POST /api/specialties` | 500 problem:ObjectOptimisticLockingFailureException | 500 problem:ObjectOptimisticLockingFailureException | MATCH |  |
+| 197 | `specialties.add.negativeId` | `POST /api/specialties` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 198 | `vets.add.existingId` | `POST /api/vets` | 201 body | 201 body | MATCH |  |
+| 199 | `vets.get.afterMerge` | `GET /api/vets/3` | 200 body | 200 body | MATCH |  |
+| 200 | `vets.add.unknownId` | `POST /api/vets` | 500 problem:ObjectOptimisticLockingFailureException | 500 problem:ObjectOptimisticLockingFailureException | MATCH |  |
+| 201 | `vets.add.missingSpecialties` | `POST /api/vets` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 202 | `vets.add.nullSpecialty` | `POST /api/vets` | 500 problem:NullPointerException | 500 problem:NullPointerException | MATCH |  |
+| 203 | `vets.update.specialtyNoName` | `PUT /api/vets/3` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 204 | `users.add.longUsername` | `POST /api/users` | 201 body | 404 problem:DataIntegrityViolationException | DIFF | status, contentType, body |
+| 205 | `users.add.longRole` | `POST /api/users` | 201 body | 404 problem:DataIntegrityViolationException | DIFF | status, contentType, body |
+| 206 | `users.add.emptyPassword` | `POST /api/users` | 400 problem:MethodArgumentNotValidException | 400 problem:MethodArgumentNotValidException | MATCH |  |
+| 207 | `users.add.stringEnabled` | `POST /api/users` | 201 body | 201 body | MATCH |  |
+| 208 | `users.add.intEnabled` | `POST /api/users` | 201 body | 201 body | MATCH |  |
+| 209 | `users.add.nullRole` | `POST /api/users` | 500 problem:NullPointerException | 500 problem:NullPointerException | MATCH |  |
+| 210 | `users.add.duplicateRoleInRequest` | `POST /api/users` | 404 problem:DataIntegrityViolationException | 404 problem:DataIntegrityViolationException | MATCH |  |
+| 211 | `nullDate.visit.dated` | `POST /api/owners/3/pets/3/visits` | 404 problem:DataIntegrityViolationException | 201 body | DIFF | status, contentType, location, body |
+| 212 | `nullDate.visit.undated` | `POST /api/owners/3/pets/3/visits` | 404 problem:DataIntegrityViolationException | 201 body | DIFF | status, contentType, location, body |
+| 213 | `nullDate.owners.get` | `GET /api/owners/3` | 200 body | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 214 | `nullDate.owners.update` | `PUT /api/owners/3` | 204 | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 215 | `nullDate.owners.pet.get` | `GET /api/owners/3/pets/3` | 404 | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 216 | `nullDate.owners.pet.update` | `PUT /api/owners/3/pets/3` | 404 | 204 | DIFF | status |
+| 217 | `nullDate.pets.update` | `PUT /api/pets/3` | 404 | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 218 | `nullDate.owners.list` | `GET /api/owners` | 200 [12] | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 219 | `nullDate.pets.list` | `GET /api/pets` | 200 [2] | 500 problem:NullPointerException | DIFF | status, contentType, body |
+| 220 | `nullDate.visits.list` | `GET /api/visits` | 404 | 200 [6] | DIFF | status, contentType, body |
 
-**125/154 cases identical** (status, content type, Location, WWW-Authenticate, CORS headers and normalised JSON body).
+**171/220 cases identical** (status, content type, Location, WWW-Authenticate, CORS and security headers, normalised JSON body).

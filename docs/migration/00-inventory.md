@@ -12,7 +12,7 @@ Everything below was either read from the code or observed by running the Java a
 | Same suite vs Java (`postgres,spring-data-jpa` profile) | same command, Java started with `--spring.profiles.active=postgres,spring-data-jpa` | **7 requests, 12 assertions, 0 failed** |
 | Extended black-box contract (new, `parity/contract_diff.py`) vs Java H2 | `python3 parity/contract_diff.py record --base http://localhost:9966/petclinic --secure-base http://localhost:9967/petclinic --out …` | 154 recorded cases ([json](evidence/java-h2-contract.json)) |
 | Same contract vs Java PostgreSQL | same, Java on PostgreSQL 16.3 | 154 recorded cases ([json](evidence/java-pg-contract.json)) |
-| Java H2 vs Java PostgreSQL | `python3 parity/contract_diff.py diff …` | **125/154 identical** — Java already behaves differently per profile ([report](evidence/java-h2-vs-java-pg.md)) |
+| Java H2 vs Java PostgreSQL | `python3 parity/contract_diff.py diff …` | **125/154 identical** at Phase 0; **171/220** after the suite was extended in Phase 4 — Java already behaves differently per profile ([report](evidence/java-h2-vs-java-pg.md)) |
 
 The existing Postman collection only covers the happy path (2 scenarios, 7 requests). To get a meaningful parity oracle we
 added `parity/contract_diff.py`: a stdlib-only Python script that drives an ordered, stateful scenario of 154 requests
@@ -168,6 +168,6 @@ service reproduces them so clients see no change, and each is listed as a follow
 ## 9. What this means for the migration
 
 - The **contract oracle** is the recorded Java behaviour, not the OpenAPI file alone (the two disagree, e.g. `/oops`, 403 vs 500).
-- Because Java's own behaviour depends on the database profile (125/154 identical between H2 and PostgreSQL), parity must
+- Because Java's own behaviour depends on the database profile (125/154 identical between H2 and PostgreSQL at Phase 0, 171/220 with the Phase 4 suite), parity must
   be measured **like-for-like**: Java on PostgreSQL vs Go on PostgreSQL with the same schema and seed scripts.
 - Go has no equivalent of H2, so PostgreSQL is the natural shared database for a side-by-side (strangler) rollout.

@@ -193,10 +193,80 @@ CASES = [
     ("auth.admin.createPlainPasswordUser", "POST", "/api/users", {"username": "plain", "password": "pw", "enabled": True, "roles": [{"name": "VET_ADMIN"}]}, ADMIN, "secure"),
     ("auth.plainPasswordUser", "GET", "/api/vets", None, ("plain", "pw"), "secure"),
     ("auth.none.unknownRoute", "GET", "/api/nope", None, None, "secure"),
+    # ---- added in Phase 4: edge cases found while building the Go service (run last so earlier ids are unchanged)
+    ("auth.none.health", "GET", "/actuator/health", None, None, "secure"),
+    ("auth.badBase64", "GET", "/api/vets", None, None, "secure", {"Authorization": "Basic !!!"}),
+    ("auth.lowercaseScheme", "GET", "/api/vets", None, None, "secure", {"Authorization": "basic " + base64.b64encode(b"admin:admin").decode()}),
+    ("auth.ownerAdmin.invalidBodyOnVetEndpoint", "POST", "/api/vets", {}, OWNER_ONLY, "secure"),
+    ("auth.ownerAdmin.badIdOnVetEndpoint", "GET", "/api/vets/abc", None, OWNER_ONLY, "secure"),
+    ("auth.ownerAdmin.negativeIdOnVetEndpoint", "GET", "/api/vets/-1", None, OWNER_ONLY, "secure"),
+    ("health", "GET", "/actuator/health", None, None, "open"),
+    ("health.noAccept", "GET", "/actuator/health", None, None, "open", {"Accept": None}),
+    ("health.liveness", "GET", "/actuator/health/liveness", None, None, "open"),
+    ("health.unknownGroup", "GET", "/actuator/health/nope", None, None, "open"),
+    ("head.request", "HEAD", "/api/pettypes", None, None, "open"),
+    ("options.plain", "OPTIONS", "/api/pettypes", None, None, "open"),
+    ("owners.get.negativeId", "GET", "/api/owners/-1", None, None, "open"),
+    ("owners.get.overflowId", "GET", "/api/owners/99999999999", None, None, "open"),
+    ("owners.get.plusSign", "GET", "/api/owners/+3", None, None, "open"),
+    ("owners.add.trailingGarbage", "POST", "/api/owners", json.dumps(OWNER) + " trailing", None, "open"),
+    ("owners.add.nullBody", "POST", "/api/owners", "null", None, "open"),
+    ("owners.add.arrayBody", "POST", "/api/owners", "[]", None, "open"),
+    ("owners.add.objectTelephone", "POST", "/api/owners", dict(OWNER, telephone={}), None, "open"),
+    ("owners.add.booleanTelephone", "POST", "/api/owners", dict(OWNER, telephone=True), None, "open"),
+    ("owners.add.floatTelephone", "POST", "/api/owners", dict(OWNER, telephone=1.5), None, "open"),
+    ("owners.add.uppercaseKey", "POST", "/api/owners", {"FIRSTNAME": "Ann", "lastName": "Lee", "address": "a", "city": "c", "telephone": "5551234567"}, None, "open"),
+    ("owners.add.noContentType", "POST", "/api/owners", OWNER, None, "open", {"Content-Type": None}),
+    ("owners.add.charset", "POST", "/api/owners", dict(OWNER, firstName="Charset"), None, "open", {"Content-Type": "application/json;charset=UTF-8"}),
+    ("owners.add.unicodeName", "POST", "/api/owners", dict(OWNER, firstName="Zoë", lastName="O'Neil-Smith"), None, "open"),
+    ("owners.pet.add.dateTime", "POST", "/api/owners/3/pets", dict(PET, name="DateTime", birthDate="2020-01-01T10:00:00"), None, "open"),
+    ("owners.pet.add.dateArray", "POST", "/api/owners/3/pets", dict(PET, name="DateArray", birthDate=[2020, 1, 1]), None, "open"),
+    ("owners.pet.add.emptyDate", "POST", "/api/owners/3/pets", dict(PET, birthDate=""), None, "open"),
+    ("owners.pet.add.floatTypeId", "POST", "/api/owners/3/pets", dict(PET, name="Floaty", type={"id": 2.7, "name": "dog"}), None, "open"),
+    ("owners.pet.add.emptyTypeId", "POST", "/api/owners/3/pets", dict(PET, type={"id": "", "name": "dog"}), None, "open"),
+    ("owners.pet.add.negativeTypeId", "POST", "/api/owners/3/pets", dict(PET, type={"id": -1, "name": "dog"}), None, "open"),
+    ("owners.pet.add.typeAsString", "POST", "/api/owners/3/pets", dict(PET, type="dog"), None, "open"),
+    ("pets.update.invalidVisits", "PUT", "/api/pets/3", dict(PET, name="Rosy", visits=[{"description": ""}]), None, "open"),
+    ("pettypes.update.negativeId", "PUT", "/api/pettypes/2", {"id": -1, "name": "dog"}, None, "open"),
+    ("visits.add.negativePetId", "POST", "/api/visits", {"date": "2024-01-01", "description": "x", "petId": -1}, None, "open"),
+    ("visits.add.negativeId", "POST", "/api/visits", {"id": -1, "date": "2024-01-01", "description": "x", "petId": 7}, None, "open"),
+    ("visits.add.existingId", "POST", "/api/visits", {"id": 1, "date": "2024-01-01", "description": "overwritten", "petId": 7}, None, "open"),
+    ("visits.get.afterMerge", "GET", "/api/visits/1", None, None, "open"),
+    ("visits.add.existingIdMissingPet", "POST", "/api/visits", {"id": 2, "date": "2024-01-01", "description": "x", "petId": 999}, None, "open"),
+    ("visits.add.unknownId", "POST", "/api/visits", {"id": 999, "date": "2024-01-01", "description": "x", "petId": 7}, None, "open"),
+    ("specialties.add.existingId", "POST", "/api/specialties", {"id": 2, "name": "surgery"}, None, "open"),
+    ("specialties.add.unknownId", "POST", "/api/specialties", {"id": 999, "name": "x"}, None, "open"),
+    ("specialties.add.negativeId", "POST", "/api/specialties", {"id": -1, "name": "x"}, None, "open"),
+    ("vets.add.existingId", "POST", "/api/vets", {"id": 3, "firstName": "Linda", "lastName": "Douglas", "specialties": [{"name": "surgery"}]}, None, "open"),
+    ("vets.get.afterMerge", "GET", "/api/vets/3", None, None, "open"),
+    ("vets.add.unknownId", "POST", "/api/vets", {"id": 999, "firstName": "No", "lastName": "Body", "specialties": []}, None, "open"),
+    ("vets.add.missingSpecialties", "POST", "/api/vets", {"firstName": "No", "lastName": "Specs"}, None, "open"),
+    ("vets.add.nullSpecialty", "POST", "/api/vets", {"firstName": "Null", "lastName": "Spec", "specialties": [None]}, None, "open"),
+    ("vets.update.specialtyNoName", "PUT", "/api/vets/3", {"firstName": "Linda", "lastName": "Douglas", "specialties": [{"id": 1}]}, None, "open"),
+    ("users.add.longUsername", "POST", "/api/users", {"username": "u" * 21, "password": "x", "enabled": True, "roles": [{"name": "VET_ADMIN"}]}, None, "open"),
+    ("users.add.longRole", "POST", "/api/users", {"username": "longrole", "password": "x", "enabled": True, "roles": [{"name": "R" * 16}]}, None, "open"),
+    ("users.add.emptyPassword", "POST", "/api/users", {"username": "emptypw", "password": "", "enabled": True, "roles": [{"name": "VET_ADMIN"}]}, None, "open"),
+    ("users.add.stringEnabled", "POST", "/api/users", {"username": "strbool", "password": "x", "enabled": "true", "roles": [{"name": "VET_ADMIN"}]}, None, "open"),
+    ("users.add.intEnabled", "POST", "/api/users", {"username": "intbool", "password": "x", "enabled": 1, "roles": [{"name": "VET_ADMIN"}]}, None, "open"),
+    ("users.add.nullRole", "POST", "/api/users", {"username": "nullrole", "password": "x", "enabled": True, "roles": [None]}, None, "open"),
+    ("users.add.duplicateRoleInRequest", "POST", "/api/users", {"username": "duprole", "password": "x", "enabled": True, "roles": [{"name": "VET_ADMIN"}, {"name": "VET_ADMIN"}]}, None, "open"),
+    # a visit without a date next to a dated one makes Java's visit sort throw; these run last because they break list reads
+    ("nullDate.visit.dated", "POST", "/api/owners/3/pets/3/visits", {"date": "2024-01-01", "description": "dated"}, None, "open"),
+    ("nullDate.visit.undated", "POST", "/api/owners/3/pets/3/visits", {"description": "undated"}, None, "open"),
+    ("nullDate.owners.get", "GET", "/api/owners/3", None, None, "open"),
+    ("nullDate.owners.update", "PUT", "/api/owners/3", {"firstName": "Eduardo", "lastName": "Rodriquez", "address": "2693 Commerce St.", "city": "McFarland", "telephone": "6085558763"}, None, "open"),
+    ("nullDate.owners.pet.get", "GET", "/api/owners/3/pets/3", None, None, "open"),
+    ("nullDate.owners.pet.update", "PUT", "/api/owners/3/pets/3", dict(PET, name="Rosy"), None, "open"),
+    ("nullDate.pets.update", "PUT", "/api/pets/3", dict(PET, name="Rosy"), None, "open"),
+    ("nullDate.owners.list", "GET", "/api/owners", None, None, "open"),
+    ("nullDate.pets.list", "GET", "/api/pets", None, None, "open"),
+    ("nullDate.visits.list", "GET", "/api/visits", None, None, "open"),
 ]
 
 HEADERS_KEPT = ("content-type", "location", "www-authenticate", "access-control-allow-origin",
-                "access-control-expose-headers", "access-control-allow-methods")
+                "access-control-expose-headers", "access-control-allow-methods",
+                "x-content-type-options", "x-xss-protection", "cache-control", "pragma", "expires", "x-frame-options")
+SECURITY_HEADERS = ("x-content-type-options", "x-xss-protection", "cache-control", "pragma", "expires", "x-frame-options")
 TS_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$")
 
 
@@ -214,7 +284,11 @@ def call(base, method, path, body, auth, extra=None):
     if body is not None:
         data = body.encode() if isinstance(body, str) else json.dumps(body).encode()
         headers["Content-Type"] = "application/json"
-    headers.update(extra or {})
+    for k, v in (extra or {}).items():
+        if v is None:
+            headers.pop(k, None)
+        else:
+            headers[k] = v
     if auth:
         headers["Authorization"] = "Basic " + base64.b64encode(f"{auth[0]}:{auth[1]}".encode()).decode()
     req = urllib.request.Request(base + path, data=data, method=method, headers=headers)
@@ -268,6 +342,7 @@ def record(args):
                         "status": status, "contentType": ctype or None,
                         "location": hdrs.get("location"), "wwwAuthenticate": hdrs.get("www-authenticate"),
                         "cors": {k: v for k, v in hdrs.items() if k.startswith("access-control")} or None,
+                        "securityHeaders": {k: hdrs[k] for k in SECURITY_HEADERS if k in hdrs} or None,
                         "body": parsed})
         print(f"{status}  {method:6} {path:42} {cid}")
     with open(args.out, "w") as f:
@@ -294,8 +369,8 @@ def diff(args):
             mismatches += 1
             continue
         notes = []
-        for field in ("status", "contentType", "location", "wwwAuthenticate", "cors", "body"):
-            if ra[field] != rb[field]:
+        for field in ("status", "contentType", "location", "wwwAuthenticate", "cors", "securityHeaders", "body"):
+            if ra.get(field) != rb.get(field):
                 notes.append(field)
         ok = not notes
         mismatches += 0 if ok else 1
@@ -304,7 +379,7 @@ def diff(args):
         f.write(f"| # | Case | Request | {args.label_a} | {args.label_b} | Result | Differs in |\n|---|---|---|---|---|---|---|\n")
         for i, (cid, method, path, sa, sb, res, n) in enumerate(rows, 1):
             f.write(f"| {i} | `{cid}` | `{method} {path}` | {sa} | {sb} | {res} | {n} |\n")
-        f.write(f"\n**{len(rows) - mismatches}/{len(rows)} cases identical** (status, content type, Location, WWW-Authenticate, CORS headers and normalised JSON body).\n")
+        f.write(f"\n**{len(rows) - mismatches}/{len(rows)} cases identical** (status, content type, Location, WWW-Authenticate, CORS and security headers, normalised JSON body).\n")
     print(f"{len(rows) - mismatches}/{len(rows)} identical")
     for cid, method, path, sa, sb, res, n in rows:
         if res != "MATCH":
