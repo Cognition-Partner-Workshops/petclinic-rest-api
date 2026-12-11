@@ -180,11 +180,11 @@ func TestUsersAndRoles(t *testing.T) {
 	if u, err := r.FindUser(ctx, "nobody"); u != nil || err != nil {
 		t.Fatalf("nobody: %v %v", u, err)
 	}
-	if err := r.InsertUser(ctx, model.User{Username: "noenabled", Password: "x"}); !isIntegrity(err) {
+	if err := r.InsertUser(ctx, model.User{Username: "noenabled", Password: ptr("x")}); !isIntegrity(err) {
 		t.Fatalf("nil enabled: want integrity violation, got %v", err)
 	}
 	enabled := true
-	if err := r.InsertUser(ctx, model.User{Username: "jdoe", Password: "x", Enabled: &enabled}); err != nil {
+	if err := r.InsertUser(ctx, model.User{Username: "jdoe", Password: ptr("x"), Enabled: &enabled}); err != nil {
 		t.Fatal(err)
 	}
 	if err := r.InsertRole(ctx, "jdoe", "ROLE_VET_ADMIN"); err != nil {
@@ -194,3 +194,5 @@ func TestUsersAndRoles(t *testing.T) {
 		t.Fatalf("duplicate role: want integrity violation, got %v", err)
 	}
 }
+
+func ptr[T any](v T) *T { return &v }

@@ -58,7 +58,7 @@ type Role struct {
 
 type User struct {
 	Username string
-	Password string
+	Password *string
 	Enabled  *bool
 	Roles    []Role
 }

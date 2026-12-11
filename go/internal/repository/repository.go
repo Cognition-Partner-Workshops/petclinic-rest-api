@@ -227,7 +227,7 @@ func (r *Repository) FindVisit(ctx context.Context, id int) (*model.Visit, error
 func (r *Repository) InsertVisit(ctx context.Context, v *model.Visit) error {
 	id, err := r.insertReturningID(ctx,
 		"INSERT INTO visits (pet_id, visit_date, description) VALUES ($1, $2, $3) RETURNING id",
-		nullableID(v.PetID), v.Date, v.Description)
+		v.PetID, v.Date, v.Description)
 	v.ID = id
 	return err
 }
@@ -235,7 +235,7 @@ func (r *Repository) InsertVisit(ctx context.Context, v *model.Visit) error {
 // UpdateVisit reports whether a row with that id existed.
 func (r *Repository) UpdateVisit(ctx context.Context, v model.Visit) (bool, error) {
 	n, err := r.exec(ctx, "UPDATE visits SET pet_id = $2, visit_date = $3, description = $4 WHERE id = $1",
-		v.ID, nullableID(v.PetID), v.Date, v.Description)
+		v.ID, v.PetID, v.Date, v.Description)
 	return n > 0, err
 }
 

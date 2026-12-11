@@ -71,8 +71,9 @@ func InTx(ctx context.Context, b TxBeginner, fn func(q Querier) error) (err erro
 	return tx.Commit(ctx)
 }
 
-// IntegrityViolation wraps a PostgreSQL integrity constraint error (SQLSTATE class 23: not-null, foreign key,
-// unique, check). It is what Spring translates into DataIntegrityViolationException.
+// IntegrityViolation wraps a PostgreSQL data error (SQLSTATE class 22, e.g. value too long) or integrity
+// constraint error (class 23: not-null, foreign key, unique, check). Hibernate and Spring translate both
+// classes into DataIntegrityViolationException.
 type IntegrityViolation struct{ Err *pgconn.PgError }
 
 func (e *IntegrityViolation) Error() string { return "data integrity violation: " + e.Err.Message }
@@ -81,7 +82,7 @@ func (e *IntegrityViolation) Unwrap() error { return e.Err }
 // Classify converts driver errors into domain errors understood by the API layer.
 func Classify(err error) error {
 	var pgErr *pgconn.PgError
-	if errors.As(err, &pgErr) && len(pgErr.Code) == 5 && pgErr.Code[:2] == "23" {
+	if errors.As(err, &pgErr) && len(pgErr.Code) == 5 && (pgErr.Code[:2] == "22" || pgErr.Code[:2] == "23") {
 		return &IntegrityViolation{Err: pgErr}
 	}
 	return err
